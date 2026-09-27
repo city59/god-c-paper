@@ -1,0 +1,404 @@
+{
+  "observed": {
+    "E01": [
+      [
+        "convergence order guarantee",
+        "p1-b6",
+        "理论保证；需证明"
+      ],
+      [
+        "function evaluations",
+        "p1-b6",
+        "计算预算；不等于运行时"
+      ],
+      [
+        "semi-linear structure",
+        "p2-b4",
+        "结构观察"
+      ]
+    ],
+    "E02": [
+      [
+        "empirical model statistics",
+        "p2-b3",
+        "统计量定义"
+      ],
+      [
+        "first-order discretization error",
+        "p1-b5",
+        "误差对象"
+      ],
+      [
+        "comparable performance",
+        "p1-b5",
+        "相近表现；不是完全相等"
+      ]
+    ],
+    "E03": [
+      [
+        "long skip connections",
+        "p2-b17",
+        "结构组件"
+      ],
+      [
+        "similar size",
+        "p2-b19",
+        "比较条件"
+      ],
+      [
+        "We hypothesize",
+        "p4-b11",
+        "机制假说"
+      ]
+    ],
+    "E04": [
+      [
+        "data-scarce",
+        "p1-b18",
+        "数据条件"
+      ],
+      [
+        "downstream tasks",
+        "p2-b9",
+        "迁移任务"
+      ],
+      [
+        "distribution gap",
+        "p3-b13",
+        "训练测试差异"
+      ]
+    ],
+    "E05": [
+      [
+        "mathematically equivalent",
+        "p2-b29",
+        "等价变换，需成立条件"
+      ],
+      [
+        "memory footprint",
+        "p9-b10",
+        "内存占用"
+      ],
+      [
+        "hardware support",
+        "p2-b20",
+        "实现适用条件"
+      ]
+    ],
+    "E06": [
+      [
+        "salient weights",
+        "p2-b5",
+        "由重要性定义支持"
+      ],
+      [
+        "measured speedup",
+        "p2-b6",
+        "实测加速"
+      ],
+      [
+        "calibration set",
+        "p2-b5",
+        "校准数据"
+      ]
+    ],
+    "E07": [
+      [
+        "communication overhead",
+        "p2-b21",
+        "成本来源"
+      ],
+      [
+        "asynchronous communication",
+        "p2-b21",
+        "执行机制"
+      ],
+      [
+        "visual fidelity",
+        "p2-b24",
+        "视觉质量维度"
+      ]
+    ],
+    "E08": [
+      [
+        "low-rank branch",
+        "p2-b24",
+        "结构分支"
+      ],
+      [
+        "redundant data movement",
+        "p10-b19",
+        "额外访存"
+      ],
+      [
+        "quality degradation",
+        "p10-b16",
+        "质量退化"
+      ]
+    ],
+    "E09": [
+      [
+        "real-world counterparts",
+        "p1-b22",
+        "模拟到真实对象"
+      ],
+      [
+        "contact localization",
+        "p1-b22",
+        "任务定义"
+      ],
+      [
+        "geometric cues",
+        "p7-b17",
+        "信息来源"
+      ]
+    ],
+    "E10": [
+      [
+        "systematic benchmarking",
+        "p1-b7",
+        "统一评测"
+      ],
+      [
+        "surface points",
+        "p4-b6",
+        "采样单位"
+      ],
+      [
+        "baseline approaches",
+        "p2-b16",
+        "评测参照"
+      ]
+    ],
+    "E11": [
+      [
+        "We hypothesize",
+        "p2-b6",
+        "假说标记"
+      ],
+      [
+        "potential explanation",
+        "p12-b12",
+        "解释不确定性"
+      ],
+      [
+        "motion realism",
+        "p12-b10",
+        "感知维度"
+      ]
+    ],
+    "E12": [
+      [
+        "physical plausibility",
+        "p2-b7",
+        "目标一"
+      ],
+      [
+        "semantic coherence",
+        "p2-b7",
+        "目标二"
+      ],
+      [
+        "suboptimal VLM initializations",
+        "p8-b22",
+        "明确失败来源"
+      ]
+    ],
+    "E13": [
+      [
+        "functional regions",
+        "p2-b10",
+        "中间建模层"
+      ],
+      [
+        "conditional latent",
+        "p3-b8",
+        "生成条件"
+      ],
+      [
+        "failure cases",
+        "p16-b8",
+        "失败证据"
+      ]
+    ],
+    "E14": [
+      [
+        "mesh-based workflow",
+        "p1-b11",
+        "使用流程"
+      ],
+      [
+        "spatial-aware optimization",
+        "p2-b18",
+        "论文原用法；自己写时优先spatially aware optimization"
+      ],
+      [
+        "unofficial implementation",
+        "p8-b7",
+        "基线实现披露"
+      ]
+    ]
+  },
+  "derived_variants": [
+    [
+      "任务界定",
+      "E01-introduction,E10-introduction",
+      "We study [task] under [constraint].",
+      "Our goal is to [operation] given [input].",
+      "The setting considered here requires [capability].",
+      "用study/consider界定研究；aim to表示目标，不表示已经达到。"
+    ],
+    [
+      "已有进展",
+      "E02-introduction,E03-introduction",
+      "Recent approaches achieve [result] through [mechanism] [citations].",
+      "[Research line] has made progress on [specific objective] [citations].",
+      "[Method] provides an effective solution when [condition] [citation].",
+      "先承认有效范围，再定位差距；避免统称所有前作失败。"
+    ],
+    [
+      "条件性缺口",
+      "E04-introduction,E08-introduction",
+      "This strategy becomes less effective when [condition].",
+      "Its dependence on [assumption] limits its use in [setting].",
+      "The remaining challenge is to [requirement] without [undesired cost].",
+      "less effective需对照；cannot仅在明确不可行时用。"
+    ],
+    [
+      "双目标张力",
+      "E05-introduction,E12-introduction",
+      "Improving [A] alone does not ensure [B].",
+      "Existing designs trade [benefit] for [cost].",
+      "The target setting requires both [A] and [B].",
+      "trade-off意味着存在权衡证据，不能仅有两个指标就称trade-off。"
+    ],
+    [
+      "观察引出设计",
+      "E01-introduction,E06-introduction",
+      "Our design follows the observation that [fact].",
+      "Inspection of [data/object] reveals [pattern].",
+      "We use this property to [operation].",
+      "observation需要测量或可验证结构；intuition可以是解释，二者分开。"
+    ],
+    [
+      "重述计算问题",
+      "E01-method,E02-method",
+      "We rewrite [expression] in terms of [variables].",
+      "This formulation separates [component A] from [component B].",
+      "The resulting expression permits [computation].",
+      "rewrite/reformulate不是approximate；等价与近似要区分。"
+    ],
+    [
+      "定义与符号",
+      "E01-method,E14-method",
+      "Let [symbol] represent [quantity].",
+      "We denote the [object] by [symbol].",
+      "Here, [symbol] specifies [meaning and units].",
+      "define用于本工作定义；denote用于记号指代。"
+    ],
+    [
+      "解释设计",
+      "E03-method,E04-method",
+      "We use [component] because [task-specific reason].",
+      "[Component] provides [information] needed for [operation].",
+      "This choice allows [effect] while retaining [property].",
+      "because应有根据；假说原因用may/help/suggest。"
+    ],
+    [
+      "阶段过渡",
+      "E02-method,E14-method",
+      "Given [intermediate result], we next compute [output].",
+      "The resulting [representation] is passed to [stage].",
+      "After [operation], [module] updates [state].",
+      "阶段顺序按真实执行写，不预设所有方法三阶段。"
+    ],
+    [
+      "区分复用与贡献",
+      "E13-method,E06-related-work",
+      "We retain [existing component] and modify [new component].",
+      "Following [citation], we use [technique] for [role].",
+      "Our extension concerns [specific difference].",
+      "adapt说明改动；adopt说明采用；extend需说清新增。"
+    ],
+    [
+      "设置公平比较",
+      "E03-experiments,E14-experiments",
+      "All variants share [controlled settings].",
+      "We match [budget] and report [remaining difference].",
+      "For [baseline], we use [implementation/version].",
+      "fair不是充分说明；直接写匹配了什么、仍差什么。"
+    ],
+    [
+      "报告数值",
+      "E01-experiments,E07-experiments",
+      "[Metric] changes from [a] to [b] on [dataset].",
+      "At [budget], our method obtains [value] versus [baseline value].",
+      "The improvement is [absolute difference] in [units].",
+      "百分比与百分点分开；降低指标时用reduction而非不明方向的gain。"
+    ],
+    [
+      "报告成本",
+      "E05-conclusion,E08-conclusion",
+      "Latency falls from [a] to [b] under [configuration].",
+      "The method requires [memory] for [workload].",
+      "We obtain a [factor] speedup relative to [baseline] on [device].",
+      "speedup=a/b；不要用faster by模糊比值。"
+    ],
+    [
+      "相近与未获益",
+      "E03-experiments,E02-experiments",
+      "The two variants achieve similar [metric] under [setting].",
+      "Increasing [budget] yields no further gain in [experiment].",
+      "We do not observe an improvement on [subset].",
+      "未显著差异需统计检验；similar不等于统计等效。"
+    ],
+    [
+      "视觉证据",
+      "E14-experiments,E11-experiments",
+      "Figure [n] shows [specific visible feature].",
+      "Compared with [baseline], [detail] is better preserved in [example].",
+      "The artifact is most evident in [region or condition].",
+      "别只写looks better；从图例不能推总体频率。"
+    ],
+    [
+      "消融解释",
+      "E08-experiments,E12-experiments",
+      "Removing [component] reduces [outcome] under [controls].",
+      "Replacing [A] with [B] changes [behavior].",
+      "This comparison supports the role of [component] in [function].",
+      "supports比proves适合经验结果；单次消融不自动证明因果机制。"
+    ],
+    [
+      "限定推断",
+      "E11-discussion,E03-experiments",
+      "These observations suggest [bounded interpretation].",
+      "One possible explanation is [hypothesis].",
+      "The pattern is consistent with [mechanism], although [alternative] remains possible.",
+      "suggest/consistent with不会将相关性升级为唯一原因。"
+    ],
+    [
+      "泛化范围",
+      "E12-experiments,E09-experiments",
+      "We evaluate on [unseen axis] while keeping [other axis] unchanged.",
+      "The model transfers from [source] to [target] using [adaptation].",
+      "The gain persists across [tested settings].",
+      "跨资产、跨类别、跨域、免微调不是同义词。"
+    ],
+    [
+      "失败与依赖",
+      "E13-discussion,E12-discussion",
+      "The method can fail when [condition].",
+      "Its reliance on [input] limits [capability].",
+      "Figure [n] illustrates [failure] caused by or associated with [factor].",
+      "原因未确定时用associated with；只在证实后用caused by。"
+    ],
+    [
+      "结尾意义",
+      "E10-conclusion,E08-conclusion",
+      "The results support [specific practical use].",
+      "This resource enables controlled studies of [question].",
+      "Extending the approach to [uncovered setting] remains future work.",
+      "避免每篇都用pave the way/unlock potential；落到具体用途和未覆盖范围。"
+    ]
+  ]
+}

@@ -1,0 +1,1265 @@
+[
+  {
+    "chapter": "abstract",
+    "template_block": "ABS-A",
+    "source_records": [
+      "a01",
+      "a02",
+      "a06"
+    ],
+    "slots": [
+      {
+        "role": "任务及已有能力",
+        "frame": "[Task] aims to [goal] and supports [specific use]."
+      },
+      {
+        "role": "具体缺口",
+        "frame": "Despite progress in [existing capability], current approaches struggle with [failure] under [condition]."
+      },
+      {
+        "role": "方法和核心洞察",
+        "frame": "We introduce [method], which addresses this issue by [central idea]."
+      },
+      {
+        "role": "机制解释；必要时按实际模块拆句",
+        "frame": "Specifically, [component or operation] uses [information] to [effect linked to the gap]."
+      },
+      {
+        "role": "真实评估及条件",
+        "frame": "Experiments on [data/tasks] show [verified finding] compared with [baselines] under [protocol]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "abstract",
+    "template_block": "ABS-B",
+    "source_records": [
+      "a04",
+      "a05"
+    ],
+    "slots": [
+      {
+        "role": "现有学习设定",
+        "frame": "Existing approaches to [task] typically rely on [supervision or training condition]."
+      },
+      {
+        "role": "现实资源与代价",
+        "frame": "Obtaining [required information] is [specific difficulty], limiting their use in [target setting]."
+      },
+      {
+        "role": "本文设定",
+        "frame": "We propose [method], which learns from [actually available data or signals]."
+      },
+      {
+        "role": "学习机制",
+        "frame": "The method [operation that produces or refines the signal] to train [predictor]."
+      },
+      {
+        "role": "按资源条件报告结果",
+        "frame": "Evaluation under [label budget/domain setting] demonstrates [verified result]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "abstract",
+    "template_block": "ABS-C",
+    "source_records": [
+      "a03"
+    ],
+    "slots": [
+      {
+        "role": "直接定义贡献",
+        "frame": "We introduce [name], a [representation or method] for [task]."
+      },
+      {
+        "role": "核心构造与启发",
+        "frame": "Motivated by [observed property], it represents [target] as [construction]."
+      },
+      {
+        "role": "具体操作",
+        "frame": "We use [mechanism] to [purpose supported by the construction]."
+      },
+      {
+        "role": "学习或求解",
+        "frame": "A [learning/optimization procedure] converts [input] into [output]."
+      },
+      {
+        "role": "验证",
+        "frame": "Experiments demonstrate [supported capability] across [evaluated tasks]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IA-P1",
+    "source_records": [
+      "i01",
+      "i09"
+    ],
+    "slots": [
+      {
+        "role": "任务地位",
+        "frame": "[Task] is an important step in [specific workflow]."
+      },
+      {
+        "role": "现有流程",
+        "frame": "Practitioners typically start from [input] and use [current process] to obtain [output]."
+      },
+      {
+        "role": "成本",
+        "frame": "This step requires [specific effort or expertise], making [desired use] difficult."
+      },
+      {
+        "role": "本文边界",
+        "frame": "We study [precise input-to-output task] in this setting."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IA-P2",
+    "source_records": [
+      "i01",
+      "i02"
+    ],
+    "slots": [
+      {
+        "role": "已有能力及引用",
+        "frame": "Existing approaches generate or predict [output] from [inputs] [citations]."
+      },
+      {
+        "role": "不匹配之处",
+        "frame": "These approaches assume [condition], whereas the target workflow provides or requires [different condition]."
+      },
+      {
+        "role": "对本文的影响",
+        "frame": "This difference leaves [specific requirement] unresolved."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IA-P3",
+    "source_records": [
+      "i01",
+      "i02"
+    ],
+    "slots": [
+      {
+        "role": "可利用信息",
+        "frame": "[Input or representation] provides [useful information] for [target]."
+      },
+      {
+        "role": "难点",
+        "frame": "Using this information requires addressing [specific challenge]."
+      },
+      {
+        "role": "条件性补充：确有第二问题时保留",
+        "frame": "A further difficulty is [another independently supported challenge]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IA-P4",
+    "source_records": [
+      "i01",
+      "i02"
+    ],
+    "slots": [
+      {
+        "role": "洞察",
+        "frame": "Our key idea is to formulate [task] as [formulation]."
+      },
+      {
+        "role": "方法",
+        "frame": "We introduce [method], which [overall operation]."
+      },
+      {
+        "role": "对应机制",
+        "frame": "[Component] uses [information] to address [challenge], while [other component, if present] handles [other requirement]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IA-P5",
+    "source_records": [
+      "i01",
+      "i02"
+    ],
+    "slots": [
+      {
+        "role": "与流程的联系",
+        "frame": "The resulting [output or interface] supports [specific workflow operation]."
+      },
+      {
+        "role": "输入或控制范围",
+        "frame": "It accepts [supported inputs or controls] and produces [demonstrated output]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IA-P6",
+    "source_records": [
+      "i01"
+    ],
+    "slots": [
+      {
+        "role": "有数据贡献时填写，否则删句",
+        "frame": "To support this task, we construct [dataset/resource] containing [verified contents]."
+      },
+      {
+        "role": "评估",
+        "frame": "Experiments compare [relevant choices] and evaluate [method] on [tasks]."
+      },
+      {
+        "role": "结果",
+        "frame": "The results demonstrate [verified finding within conditions]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IB-P1",
+    "source_records": [
+      "i03"
+    ],
+    "slots": [
+      {
+        "role": "任务",
+        "frame": "[Task] transforms [input] into [output] while preserving [required property]."
+      },
+      {
+        "role": "进展",
+        "frame": "Recent [approaches] achieve [established capability] [citations]."
+      },
+      {
+        "role": "限制场景",
+        "frame": "When applied to [target condition], however, they exhibit [observed failure]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IB-P2",
+    "source_records": [
+      "i03"
+    ],
+    "slots": [
+      {
+        "role": "已有路线",
+        "frame": "A common strategy uses [approach] to address this problem [citations]."
+      },
+      {
+        "role": "具体限制",
+        "frame": "Its reliance on [assumption or mechanism] limits [capability] under [condition]."
+      },
+      {
+        "role": "机会",
+        "frame": "The capabilities of [available model or principle] motivate [alternative direction]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IB-P3",
+    "source_records": [
+      "i10"
+    ],
+    "slots": [
+      {
+        "role": "观察",
+        "frame": "We observe that [operation] leads to [failure] in [setting]."
+      },
+      {
+        "role": "具体例子",
+        "frame": "For example, [actual example that makes the failure concrete]."
+      },
+      {
+        "role": "直接办法及其实际不足",
+        "frame": "A direct approach is to [alternative], but [documented observation] shows [remaining problem]."
+      },
+      {
+        "role": "替代机制",
+        "frame": "We instead [core operation]."
+      },
+      {
+        "role": "作用",
+        "frame": "This [supported mechanism-level effect]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IB-P4",
+    "source_records": [
+      "i03"
+    ],
+    "slots": [
+      {
+        "role": "方案",
+        "frame": "We propose [method] for [task]."
+      },
+      {
+        "role": "机制一",
+        "frame": "To address [challenge A], we [operation A]."
+      },
+      {
+        "role": "确有第二机制才保留",
+        "frame": "To address [challenge B], we [operation B]."
+      },
+      {
+        "role": "确有联合阶段才保留",
+        "frame": "The components are [joint procedure] to balance [relevant objectives]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IC-P1",
+    "source_records": [
+      "i04",
+      "i05"
+    ],
+    "slots": [
+      {
+        "role": "对象及任务",
+        "frame": "Representing [target] is central to [task]."
+      },
+      {
+        "role": "信息需求",
+        "frame": "The representation needs to capture [task-relevant relationships or properties]."
+      },
+      {
+        "role": "已有表示取舍",
+        "frame": "Existing [representation] supports [capability] but incurs [specific limitation] [citations]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IC-P2",
+    "source_records": [
+      "i04",
+      "i05"
+    ],
+    "slots": [
+      {
+        "role": "结构观察",
+        "frame": "We exploit the observation that [property of the target]."
+      },
+      {
+        "role": "表示设计",
+        "frame": "This motivates a representation that organizes [information] as [construction]."
+      },
+      {
+        "role": "理由",
+        "frame": "The construction enables [operation] while addressing [identified limitation]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IC-P3",
+    "source_records": [
+      "i04",
+      "i05"
+    ],
+    "slots": [
+      {
+        "role": "引出方法",
+        "frame": "We introduce [method] based on this representation."
+      },
+      {
+        "role": "关键处理",
+        "frame": "[Operation A] establishes [information or structure], after which [operation B] produces [output]."
+      },
+      {
+        "role": "能力与机制联系",
+        "frame": "This organization supports [demonstrated use] through [specific property]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "ID-P1",
+    "source_records": [
+      "i06",
+      "i07"
+    ],
+    "slots": [
+      {
+        "role": "任务",
+        "frame": "[Task] supports [specific downstream use]."
+      },
+      {
+        "role": "已有成绩",
+        "frame": "Supervised approaches achieve [established capability] under [training condition] [citations]."
+      },
+      {
+        "role": "资源问题",
+        "frame": "In [target setting], [labels or matching training data] are [specific difficulty]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "ID-P2",
+    "source_records": [
+      "i06",
+      "i07"
+    ],
+    "slots": [
+      {
+        "role": "替代路径",
+        "frame": "[Alternative class] reduces reliance on [resource] [citations]."
+      },
+      {
+        "role": "不足",
+        "frame": "However, [observed limitation] restricts its use under [condition]."
+      },
+      {
+        "role": "研究设定",
+        "frame": "We therefore consider [task] with [available supervision]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "ID-P3",
+    "source_records": [
+      "i06",
+      "i07"
+    ],
+    "slots": [
+      {
+        "role": "可用信号",
+        "frame": "Our approach obtains [training signal] from [available information]."
+      },
+      {
+        "role": "机制",
+        "frame": "[Mechanism] transforms or refines this signal to train [predictor]."
+      },
+      {
+        "role": "训练使用区别",
+        "frame": "During inference, [actual inference procedure]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "ID-P4",
+    "source_records": [
+      "i06",
+      "i07",
+      "e08"
+    ],
+    "slots": [
+      {
+        "role": "评估设定",
+        "frame": "We evaluate [method] under [supervision and domain conditions]."
+      },
+      {
+        "role": "结果",
+        "frame": "The results show [verified advantage] on [setting]."
+      },
+      {
+        "role": "有反向结果时写",
+        "frame": "Under [other condition], [comparison or trade-off]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IE-P1",
+    "source_records": [
+      "i08"
+    ],
+    "slots": [
+      {
+        "role": "目标",
+        "frame": "Producing [complete output] from [user input] requires [desired qualities]."
+      },
+      {
+        "role": "路线一",
+        "frame": "Existing [approach A] relies on [resource or rules], which [specific cost] [citations]."
+      },
+      {
+        "role": "路线二",
+        "frame": "[Approach B] provides [capability] but is limited by [different bottleneck] [citations]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IE-P2",
+    "source_records": [
+      "i08"
+    ],
+    "slots": [
+      {
+        "role": "实际资源限制",
+        "frame": "Available [resources] lack [necessary property]."
+      },
+      {
+        "role": "有资源贡献时写",
+        "frame": "We construct [resource] to support [requirement]."
+      },
+      {
+        "role": "系统原则",
+        "frame": "Advances in [relevant models] enable us to [core system idea]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "IE-P3",
+    "source_records": [
+      "i08"
+    ],
+    "slots": [
+      {
+        "role": "输入处理",
+        "frame": "The system first converts [input] into [intermediate output]."
+      },
+      {
+        "role": "中间阶段",
+        "frame": "It then uses [analysis or retrieval] to obtain [next representation]."
+      },
+      {
+        "role": "关键协调",
+        "frame": "[Mechanism] enforces [actual constraints or relationships]."
+      },
+      {
+        "role": "最终输出",
+        "frame": "The resulting [output] supports [demonstrated capability]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "introduction",
+    "template_block": "I-END",
+    "source_records": [
+      "i01",
+      "i03",
+      "i04",
+      "i07"
+    ],
+    "slots": [
+      {
+        "role": "证据预告",
+        "frame": "Experiments on [tasks/data] evaluate [main claims] and demonstrate [supported result]."
+      },
+      {
+        "role": "贡献项句式，可对真实独立贡献重复",
+        "frame": "We introduce [specific artifact or mechanism] that enables [verified capability]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "related-work",
+    "template_block": "RW-P",
+    "source_records": [
+      "r01",
+      "r02",
+      "r03",
+      "r04",
+      "r05"
+    ],
+    "slots": [
+      {
+        "role": "界定研究线",
+        "frame": "Research on [relevant topic] has explored [main approach families] [citations]."
+      },
+      {
+        "role": "代表性能力",
+        "frame": "[Representative approaches] use [principle] to achieve [supported capability] [citations]."
+      },
+      {
+        "role": "发展或取舍",
+        "frame": "[Other approaches] address [requirement], with [documented assumption or trade-off] [citations]."
+      },
+      {
+        "role": "与本文实质联系",
+        "frame": "Our setting differs in [input/output/supervision/assumption], motivating [specific design choice]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "related-work",
+    "template_block": "RW-CLOSE",
+    "source_records": [
+      "r06",
+      "r03"
+    ],
+    "slots": [
+      {
+        "role": "共同点",
+        "frame": "[Prior work] is closely related to ours in its use of [shared principle] [citation]."
+      },
+      {
+        "role": "差异",
+        "frame": "It targets [prior setting] using [prior operation], whereas our task requires [different requirement]."
+      },
+      {
+        "role": "本文操作",
+        "frame": "We [actual operation] to satisfy this requirement."
+      },
+      {
+        "role": "结果形式",
+        "frame": "This produces [output or supported capability]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "M-OV",
+    "source_records": [
+      "m01",
+      "m06",
+      "m07",
+      "m08",
+      "m10"
+    ],
+    "slots": [
+      {
+        "role": "输入和目标",
+        "frame": "Given [input], our goal is to obtain [output] with [required property]."
+      },
+      {
+        "role": "总体表示或框架",
+        "frame": "Our approach uses [representation/framework] to [overall operation], as shown in Fig. [figure]."
+      },
+      {
+        "role": "第一阶段",
+        "frame": "[Stage A] produces [intermediate result] from [available information]."
+      },
+      {
+        "role": "后续阶段",
+        "frame": "[Stage B] uses this result to [next operation or objective]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "MA-P1",
+    "source_records": [
+      "m01"
+    ],
+    "slots": [
+      {
+        "role": "输入形式",
+        "frame": "We represent [input] as [sequence or structured elements]."
+      },
+      {
+        "role": "编码",
+        "frame": "The encoder maps [encoded elements] to [latent representation]."
+      },
+      {
+        "role": "预测",
+        "frame": "[Decoder] predicts [output fields] from this representation."
+      },
+      {
+        "role": "确有字段依赖时",
+        "frame": "Predicted [field A] conditions [field B] to preserve [required correspondence]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "MA-P2",
+    "source_records": [
+      "m01"
+    ],
+    "slots": [
+      {
+        "role": "输出组合",
+        "frame": "We combine [predicted fields] into [complete output]."
+      },
+      {
+        "role": "确有执行阶段时",
+        "frame": "[Executor or postprocessor] converts this output into [final result]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "MA-P3",
+    "source_records": [
+      "m02"
+    ],
+    "slots": [
+      {
+        "role": "已有目标",
+        "frame": "The training objective includes [loss terms]."
+      },
+      {
+        "role": "旧目标的假设",
+        "frame": "The conventional [term] treats [condition] as [assumption]."
+      },
+      {
+        "role": "任务差异",
+        "frame": "In our task, [actual property] makes this assumption inappropriate for [case]."
+      },
+      {
+        "role": "本文定义",
+        "frame": "We therefore use [modified objective], defined in Eq. [equation], where [variable definitions]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "MB-P1",
+    "source_records": [
+      "m03",
+      "m04"
+    ],
+    "slots": [
+      {
+        "role": "对象",
+        "frame": "We represent [target] by [elements or variables]."
+      },
+      {
+        "role": "关系",
+        "frame": "[Relations] encode [task-relevant information]."
+      },
+      {
+        "role": "确有约束时",
+        "frame": "A valid representation satisfies [actual conditions]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "MB-P2",
+    "source_records": [
+      "m03",
+      "m04"
+    ],
+    "slots": [
+      {
+        "role": "设计目标",
+        "frame": "The representation should [specific design requirement]."
+      },
+      {
+        "role": "直接构造的问题",
+        "frame": "Directly using [construction] leads to [supported difficulty]."
+      },
+      {
+        "role": "本文构造",
+        "frame": "We use [construction or parameterization] to address this issue."
+      },
+      {
+        "role": "精确定义",
+        "frame": "The resulting representation is defined by [variables/equation], with [definitions]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "MB-P3",
+    "source_records": [
+      "m03"
+    ],
+    "slots": [
+      {
+        "role": "依赖",
+        "frame": "We first generate [structure A] and then condition [structure B] on it."
+      },
+      {
+        "role": "保证与剩余问题",
+        "frame": "This construction satisfies [actually guaranteed conditions], while [remaining requirement] is handled by [actual procedure]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "MC1",
+    "source_records": [
+      "m05"
+    ],
+    "slots": [
+      {
+        "role": "初始化",
+        "frame": "We initialize [optimization variables] from [input or initial state]."
+      },
+      {
+        "role": "目标来源",
+        "frame": "[Model or prior] provides [guidance] for optimizing [variables]."
+      },
+      {
+        "role": "关键修正",
+        "frame": "To address [specific failure], we modify [signal or objective] using [mechanism]."
+      },
+      {
+        "role": "输出；此功能在原例流程图中",
+        "frame": "After optimization, [actual conversion] produces [final output]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "MC2",
+    "source_records": [
+      "m07"
+    ],
+    "slots": [
+      {
+        "role": "变量",
+        "frame": "The model consists of [component A] and [component B]."
+      },
+      {
+        "role": "困难",
+        "frame": "Jointly learning them is under-constrained because [actual ambiguity]."
+      },
+      {
+        "role": "第一阶段",
+        "frame": "We first estimate [A] using [constraint or supervision]."
+      },
+      {
+        "role": "第二阶段",
+        "frame": "We then learn [B] with [objective and any actual approximation]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "MD-P1",
+    "source_records": [
+      "m09",
+      "m10"
+    ],
+    "slots": [
+      {
+        "role": "可用数据",
+        "frame": "Training uses [available data and annotation conditions]."
+      },
+      {
+        "role": "信号获取",
+        "frame": "[Mechanism] obtains [training signal] from [information]."
+      },
+      {
+        "role": "信号改进",
+        "frame": "[Filtering/refinement operation] addresses [actual signal problem]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "MD-P2",
+    "source_records": [
+      "m09",
+      "m10"
+    ],
+    "slots": [
+      {
+        "role": "网络职责",
+        "frame": "The predictor maps [input] to [target]."
+      },
+      {
+        "role": "信号与学习联系",
+        "frame": "We train it using [objective based on the available signal]."
+      },
+      {
+        "role": "有额外模块时",
+        "frame": "[Auxiliary component] is used for [actual role] during [training stage]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "ME-P",
+    "source_records": [
+      "m08",
+      "m11"
+    ],
+    "slots": [
+      {
+        "role": "阶段输入",
+        "frame": "This stage takes [intermediate input] produced by [preceding stage]."
+      },
+      {
+        "role": "处理",
+        "frame": "We apply [operation] to obtain [intermediate output]."
+      },
+      {
+        "role": "接口",
+        "frame": "The output supplies [information] for [next operation]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "method",
+    "template_block": "ME-TRAIN",
+    "source_records": [
+      "m06",
+      "m08",
+      "m11"
+    ],
+    "slots": [
+      {
+        "role": "学习对象",
+        "frame": "We train or optimize [actual variables/models] using [data and signals]."
+      },
+      {
+        "role": "顺序或联合关系",
+        "frame": "[Components] are [trained sequentially/jointly as actually implemented] to [purpose]."
+      },
+      {
+        "role": "实现定义",
+        "frame": "The objective is [actual equation], where [definitions]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "experiments",
+    "template_block": "E-PLAN",
+    "source_records": [
+      "e01",
+      "e02",
+      "e03"
+    ],
+    "slots": [
+      {
+        "role": "目标",
+        "frame": "We evaluate whether [method] achieves [main claims]."
+      },
+      {
+        "role": "主要证据",
+        "frame": "We first examine [primary question] through [actual experiment]."
+      },
+      {
+        "role": "补充证据",
+        "frame": "We then evaluate [additional questions] using [actual comparisons or ablations]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "experiments",
+    "template_block": "E-SET",
+    "source_records": [
+      "e03",
+      "e04",
+      "e05"
+    ],
+    "slots": [
+      {
+        "role": "数据设定",
+        "frame": "We evaluate on [datasets] using [training/test split and input conditions]."
+      },
+      {
+        "role": "基线",
+        "frame": "We compare with [baselines], adapting [necessary components] for [target task]."
+      },
+      {
+        "role": "可比条件",
+        "frame": "All compared methods use [shared conditions]; [actual differences] are reported separately."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "experiments",
+    "template_block": "E-RESULT",
+    "source_records": [
+      "e05",
+      "e08"
+    ],
+    "slots": [
+      {
+        "role": "定位结果",
+        "frame": "Table/Fig. [reference] compares [methods] under [condition]."
+      },
+      {
+        "role": "主要观察",
+        "frame": "[Method] achieves [verified result] on [metric or outcome]."
+      },
+      {
+        "role": "确有取舍时",
+        "frame": "Under [other condition/metric], however, [verified trade-off]."
+      },
+      {
+        "role": "解释范围",
+        "frame": "These observations support [bounded conclusion tied to the task]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "experiments",
+    "template_block": "E-ABL",
+    "source_records": [
+      "e06",
+      "e07",
+      "e09"
+    ],
+    "slots": [
+      {
+        "role": "问题",
+        "frame": "We examine the effect of [component or design choice] on [claimed capability]."
+      },
+      {
+        "role": "比较",
+        "frame": "We compare [actual variants] under [controlled conditions]."
+      },
+      {
+        "role": "观察",
+        "frame": "Table/Fig. [reference] shows [observed change]."
+      },
+      {
+        "role": "解释",
+        "frame": "This result indicates [supported interpretation]; [remaining uncertainty, if material]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "experiments",
+    "template_block": "E-DOMAIN",
+    "source_records": [
+      "e08"
+    ],
+    "slots": [
+      {
+        "role": "条件",
+        "frame": "Both methods are trained on [source data] and evaluated on [target domains]."
+      },
+      {
+        "role": "域内",
+        "frame": "On [matched domain], [verified comparison]."
+      },
+      {
+        "role": "域外",
+        "frame": "On [different domain], [verified comparison]."
+      },
+      {
+        "role": "结论",
+        "frame": "The difference highlights [supported generalization finding]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "experiments",
+    "template_block": "E-TIME",
+    "source_records": [
+      "e11",
+      "e12"
+    ],
+    "slots": [
+      {
+        "role": "条件",
+        "frame": "Experiments run on [hardware/software] with [problem size]."
+      },
+      {
+        "role": "阶段",
+        "frame": "We measure [training/inference/optimization or other actual stage] separately from [other stage]."
+      },
+      {
+        "role": "开销",
+        "frame": "[Stage] requires [measured time/memory/throughput] under these conditions."
+      },
+      {
+        "role": "有测量依据才写",
+        "frame": "The additional cost comes from [measured or documented operation]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "experiments",
+    "template_block": "E-USER",
+    "source_records": [
+      "e10"
+    ],
+    "slots": [
+      {
+        "role": "问题",
+        "frame": "We conducted a user study to assess [evaluated qualities]."
+      },
+      {
+        "role": "任务",
+        "frame": "Participants answered [actual questions] about [presented outputs]."
+      },
+      {
+        "role": "参与者",
+        "frame": "The study included [actual participant composition]."
+      },
+      {
+        "role": "程序",
+        "frame": "Outputs were presented in [actual order/control procedure], and participants [actual response task]."
+      },
+      {
+        "role": "结果",
+        "frame": "Table [reference] reports [observed outcome]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "discussion",
+    "template_block": "D-FAIL",
+    "source_records": [
+      "d01",
+      "d02"
+    ],
+    "slots": [
+      {
+        "role": "条件",
+        "frame": "The method struggles when [specific condition]."
+      },
+      {
+        "role": "表现",
+        "frame": "As shown in Fig. [reference], this leads to [observed failure]."
+      },
+      {
+        "role": "原因",
+        "frame": "[Established mechanism] explains this behavior. / We hypothesize that [unverified explanation]."
+      },
+      {
+        "role": "影响",
+        "frame": "This limits [specific capability] in [setting]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "discussion",
+    "template_block": "D-DEPEND",
+    "source_records": [
+      "d03",
+      "d04"
+    ],
+    "slots": [
+      {
+        "role": "依赖",
+        "frame": "Our method relies on [upstream component]."
+      },
+      {
+        "role": "传播",
+        "frame": "When this component produces [error], the error affects [downstream output]."
+      },
+      {
+        "role": "例子",
+        "frame": "For example, [actual failure case]."
+      },
+      {
+        "role": "方向",
+        "frame": "Improving [relevant component or constraint] may help address this issue."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "discussion",
+    "template_block": "D-SCOPE",
+    "source_records": [
+      "d05",
+      "d06"
+    ],
+    "slots": [
+      {
+        "role": "边界",
+        "frame": "The current formulation assumes [actual condition] and does not explicitly handle [uncovered case]."
+      },
+      {
+        "role": "后续",
+        "frame": "An extension could use [plausible information or mechanism] to address [this limitation]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "conclusion",
+    "template_block": "CON-P",
+    "source_records": [
+      "c01",
+      "c02",
+      "c03",
+      "c05"
+    ],
+    "slots": [
+      {
+        "role": "研究产物",
+        "frame": "We presented [method or representation] for [task]."
+      },
+      {
+        "role": "核心洞察",
+        "frame": "The central idea is to [actual insight or construction]."
+      },
+      {
+        "role": "关键处理",
+        "frame": "[Mechanism] enables [supported operation or capability]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  },
+  {
+    "chapter": "conclusion",
+    "template_block": "CON-OPT",
+    "source_records": [
+      "c02",
+      "c03",
+      "c04",
+      "c05",
+      "c06"
+    ],
+    "slots": [
+      {
+        "role": "已有实验结论",
+        "frame": "Evaluation on [tasks/data] demonstrates [verified finding]."
+      },
+      {
+        "role": "独立数据贡献时",
+        "frame": "We also introduced [resource] for [supported purpose]."
+      },
+      {
+        "role": "已展示的使用能力",
+        "frame": "The resulting [output or method] supports [demonstrated application]."
+      }
+    ],
+    "status": "source_function_abstraction_not_verbatim_or_empirical_sentence_count"
+  }
+]

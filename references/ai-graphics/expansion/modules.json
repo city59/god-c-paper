@@ -1,0 +1,739 @@
+[
+  {
+    "chapter": "abstract",
+    "id": "X-A1",
+    "title": "质量—成本双目标摘要",
+    "source_records": [
+      "E05-introduction",
+      "E07-introduction",
+      "E08-introduction"
+    ],
+    "use": "有真实成本瓶颈且同时评估质量与成本；不预设一定全面占优。",
+    "slots": [
+      {
+        "role": "任务与成本",
+        "frame": "[Task/model family] offers [capability], but its [measured cost] limits [use case]."
+      },
+      {
+        "role": "已有解法缺口",
+        "frame": "Existing [approaches] improve [axis A] while leaving [axis B] unresolved under [condition]."
+      },
+      {
+        "role": "核心机制",
+        "frame": "We introduce [method], which [specific transformation] by exploiting [observed property]."
+      },
+      {
+        "role": "实现桥梁（可选）",
+        "frame": "To realize this benefit on [platform], [implementation] reduces [identified overhead]."
+      },
+      {
+        "role": "受限结果",
+        "frame": "On [benchmark and hardware], the method achieves [quality result] with [cost result] relative to [baseline]."
+      }
+    ]
+  },
+  {
+    "chapter": "abstract",
+    "id": "X-A2",
+    "title": "资源—协议—发现摘要",
+    "source_records": [
+      "E09-abstract",
+      "E10-introduction"
+    ],
+    "use": "数据集或基准是实际贡献；不要求虚构新网络。",
+    "slots": [
+      {
+        "role": "需求缺口",
+        "frame": "Evaluating [capability] requires [coverage/protocol], which is missing from [existing resources]."
+      },
+      {
+        "role": "资源定义",
+        "frame": "We introduce [resource], containing [units/modalities] collected under [conditions]."
+      },
+      {
+        "role": "任务覆盖",
+        "frame": "The benchmark evaluates [task families] using [shared protocol]."
+      },
+      {
+        "role": "核心发现",
+        "frame": "Across [settings], the results reveal [specific contrast or dependency]."
+      },
+      {
+        "role": "使用价值",
+        "frame": "The resource supports studying [research question] within [coverage boundary]."
+      }
+    ]
+  },
+  {
+    "chapter": "abstract",
+    "id": "X-A3",
+    "title": "结构洞察—算法摘要",
+    "source_records": [
+      "E01-introduction",
+      "E02-introduction"
+    ],
+    "use": "有可表述的结构或形式化结果；理论保证句是可选槽。",
+    "slots": [
+      {
+        "role": "瓶颈",
+        "frame": "[Existing procedure] incurs [cost/error] when [condition]."
+      },
+      {
+        "role": "洞察",
+        "frame": "We identify [structural property] that enables [reformulation]."
+      },
+      {
+        "role": "算法",
+        "frame": "The resulting [algorithm] computes [part A] and approximates [part B] using [rule]."
+      },
+      {
+        "role": "保证（有证明才用）",
+        "frame": "Under [assumptions], we establish [precise property] for [defined object]."
+      },
+      {
+        "role": "经验范围",
+        "frame": "Experiments on [settings] show [result] at [budget]."
+      }
+    ]
+  },
+  {
+    "chapter": "introduction",
+    "id": "X-I1",
+    "title": "数学结构／未决设计选择",
+    "source_records": [
+      "E01-introduction",
+      "E02-introduction",
+      "E03-introduction"
+    ],
+    "use": "接在任务背景之后；可用于算法或架构问题，不强求公式。",
+    "slots": [
+      {
+        "role": "承认进展",
+        "frame": "Recent [methods] have improved [objective] through [common mechanism]."
+      },
+      {
+        "role": "定位未决选择",
+        "frame": "However, it remains unclear how [design choice] affects [outcome] under [setting]."
+      },
+      {
+        "role": "结构观察",
+        "frame": "Examining [object] reveals [property] that these methods do not explicitly use."
+      },
+      {
+        "role": "推导设计",
+        "frame": "This observation motivates [reformulation/design], in which [division of responsibilities]."
+      },
+      {
+        "role": "可检验预期",
+        "frame": "We evaluate whether this change improves [outcome] while keeping [controls] fixed."
+      }
+    ]
+  },
+  {
+    "chapter": "introduction",
+    "id": "X-I2",
+    "title": "算法改进—部署障碍—系统响应",
+    "source_records": [
+      "E06-introduction",
+      "E07-introduction",
+      "E08-introduction"
+    ],
+    "use": "适用于算法上看似有效、实现时又引入成本的工作。",
+    "slots": [
+      {
+        "role": "朴素方案",
+        "frame": "A direct way to reduce [cost] is to [operation]."
+      },
+      {
+        "role": "新障碍",
+        "frame": "Yet this introduces [overhead or quality failure], which offsets [expected benefit]."
+      },
+      {
+        "role": "关键观察",
+        "frame": "We observe [reusable structure/asymmetry] in [measured setting]."
+      },
+      {
+        "role": "算法响应",
+        "frame": "Our method uses this property to [mechanism]."
+      },
+      {
+        "role": "系统响应",
+        "frame": "We implement [execution strategy] so that [new cost] does not dominate [saved cost]."
+      },
+      {
+        "role": "验证路线",
+        "frame": "We assess both [output quality] and [measured deployment outcome] on [scope]."
+      }
+    ]
+  },
+  {
+    "chapter": "introduction",
+    "id": "X-I3",
+    "title": "基准需求与知识缺口",
+    "source_records": [
+      "E09-abstract",
+      "E10-introduction"
+    ],
+    "use": "资源型论文主线；两个需求只有真实存在才保留。",
+    "slots": [
+      {
+        "role": "现有范围",
+        "frame": "Existing studies examine [capability] using [current data and settings]."
+      },
+      {
+        "role": "比较障碍",
+        "frame": "Differences in [coverage/protocol] make it difficult to determine [research question]."
+      },
+      {
+        "role": "数据需求",
+        "frame": "Addressing this question requires [missing observations]."
+      },
+      {
+        "role": "评估需求",
+        "frame": "It also requires [standardized task or comparison]."
+      },
+      {
+        "role": "贡献配对",
+        "frame": "We provide [dataset] and [benchmark protocol] to meet these needs."
+      },
+      {
+        "role": "知识产出",
+        "frame": "The evaluation identifies [finding], clarifying [when/why a capability matters]."
+      }
+    ]
+  },
+  {
+    "chapter": "introduction",
+    "id": "X-I4",
+    "title": "成熟范式迁移到异质领域",
+    "source_records": [
+      "E04-introduction",
+      "E11-introduction"
+    ],
+    "use": "有先验/预训练迁移机会，但目标域条件有差异；两篇机制并不相同。",
+    "slots": [
+      {
+        "role": "迁移机会",
+        "frame": "[Paradigm] has enabled [capability] in [source setting]."
+      },
+      {
+        "role": "目标域障碍",
+        "frame": "Applying it to [target setting] is complicated by [data/physical/structural difference]."
+      },
+      {
+        "role": "具体后果",
+        "frame": "In particular, [difference] prevents [naive adaptation] from [desired behavior]."
+      },
+      {
+        "role": "本工作响应",
+        "frame": "We adapt [source knowledge] through [mechanism suited to the target]."
+      },
+      {
+        "role": "验证边界",
+        "frame": "We test this approach on [target conditions], focusing on [specific scope]."
+      }
+    ]
+  },
+  {
+    "chapter": "related-work",
+    "id": "X-R1",
+    "title": "算法与系统分层综述",
+    "source_records": [
+      "E06-related-work",
+      "E08-related-work"
+    ],
+    "use": "系统或效率工作；不把算法指标当运行时收益。",
+    "slots": [
+      {
+        "role": "技术类别",
+        "frame": "Prior [compression/acceleration] methods operate through [categories with citations]."
+      },
+      {
+        "role": "选定范围",
+        "frame": "We focus on [setting] because [workload requirement]."
+      },
+      {
+        "role": "算法差别",
+        "frame": "The closest approaches use [mechanism], whereas ours changes [specific component]."
+      },
+      {
+        "role": "实现条件",
+        "frame": "Their practical benefit depends on [kernel/hardware/data-movement condition]."
+      },
+      {
+        "role": "本工作定位",
+        "frame": "Our implementation addresses [remaining execution constraint] through [strategy]."
+      }
+    ]
+  },
+  {
+    "chapter": "related-work",
+    "id": "X-R2",
+    "title": "资源覆盖与最近前作",
+    "source_records": [
+      "E09-related-work",
+      "E10-related-work"
+    ],
+    "use": "先比覆盖维度，再解释最近数据集的关系，不按论文逐篇罗列。",
+    "slots": [
+      {
+        "role": "分类维度",
+        "frame": "Existing datasets cover [axis A], [axis B], or [axis C] [citations]."
+      },
+      {
+        "role": "承认能力",
+        "frame": "[Closest resource] provides [valuable coverage] and supports [tasks]."
+      },
+      {
+        "role": "条件差别",
+        "frame": "Its [data acquisition/evaluation condition] differs from the [target condition] considered here."
+      },
+      {
+        "role": "新增内容",
+        "frame": "Our resource adds [observations/protocols], enabling [previously unavailable comparison]."
+      }
+    ]
+  },
+  {
+    "chapter": "related-work",
+    "id": "X-R3",
+    "title": "已有模块与新增模块的边界",
+    "source_records": [
+      "E13-method",
+      "E14-experiments"
+    ],
+    "use": "避免把复用编码器/工具写成原创；可放在方法的相关设计段。",
+    "slots": [
+      {
+        "role": "复用",
+        "frame": "We adopt [component] from [citation] for [function]."
+      },
+      {
+        "role": "必要变化",
+        "frame": "The target setting additionally requires [capability]."
+      },
+      {
+        "role": "新增",
+        "frame": "We therefore introduce [new component], which [mechanism]."
+      },
+      {
+        "role": "比较范围",
+        "frame": "We compare [systems] on [shared capability], and treat [nonmatching systems] as references for [limited purpose]."
+      }
+    ]
+  },
+  {
+    "chapter": "method",
+    "id": "X-M1",
+    "title": "结构分解与理论算法",
+    "source_records": [
+      "E01-method",
+      "E02-method"
+    ],
+    "use": "不同于网络流水线；保证必须有已提供的定理与假设。",
+    "slots": [
+      {
+        "role": "定义对象",
+        "frame": "Let [symbol] denote [object] under [assumptions]."
+      },
+      {
+        "role": "分解",
+        "frame": "We express [quantity] as [tractable part] plus [remaining part]."
+      },
+      {
+        "role": "精确部分",
+        "frame": "The first term can be evaluated [analytically/exactly] because [property]."
+      },
+      {
+        "role": "近似部分",
+        "frame": "We approximate the remaining term using [algorithm and approximation order]."
+      },
+      {
+        "role": "保证与定位（可选）",
+        "frame": "[Theorem reference] establishes [property] under [conditions]; [appendix] provides the proof."
+      },
+      {
+        "role": "实践条件",
+        "frame": "In implementation, [step/parameter choice] controls [tradeoff]."
+      }
+    ]
+  },
+  {
+    "chapter": "method",
+    "id": "X-M2",
+    "title": "动机实验到可部署设计",
+    "source_records": [
+      "E05-method",
+      "E06-method",
+      "E08-experiments"
+    ],
+    "use": "动机用的理想化操作不一定是最终实现。",
+    "slots": [
+      {
+        "role": "观察设定",
+        "frame": "To examine [hypothesis], we first measure [quantity] under [controlled intervention]."
+      },
+      {
+        "role": "观察结果",
+        "frame": "The result indicates that [subset/property] contributes disproportionately to [effect]."
+      },
+      {
+        "role": "理想方案局限",
+        "frame": "Directly using this intervention would require [impractical operation]."
+      },
+      {
+        "role": "可执行替代",
+        "frame": "We instead implement [transformation], which preserves [desired effect] while allowing [supported operation]."
+      },
+      {
+        "role": "必要检验",
+        "frame": "We separately evaluate [approximation quality] and [execution cost]."
+      }
+    ]
+  },
+  {
+    "chapter": "method",
+    "id": "X-M3",
+    "title": "数据构造与测量协议",
+    "source_records": [
+      "E10-method"
+    ],
+    "use": "单篇采集实例抽象；详细QA/许可要求属于检查清单，不谎称原文每项都有。",
+    "slots": [
+      {
+        "role": "采集单位",
+        "frame": "For each [unit], we acquire [measurements] using [equipment or source]."
+      },
+      {
+        "role": "选择规则",
+        "frame": "We select [positions/examples] according to [coverage criteria]."
+      },
+      {
+        "role": "环境控制",
+        "frame": "During acquisition, [conditions] are controlled to limit [confound]."
+      },
+      {
+        "role": "对应关系",
+        "frame": "The [modalities/labels] are aligned through [synchronization or association rule]."
+      },
+      {
+        "role": "输出记录",
+        "frame": "Each released sample contains [fields] and [relevant metadata]."
+      }
+    ]
+  },
+  {
+    "chapter": "method",
+    "id": "X-M4",
+    "title": "异质数据到训练策略",
+    "source_records": [
+      "E04-method"
+    ],
+    "use": "用于多任务预训练；不把PDE专用Fourier机制强加给一般AI。",
+    "slots": [
+      {
+        "role": "输入差异",
+        "frame": "The training sources differ in [shape, sequence length, channels, or other actual axes]."
+      },
+      {
+        "role": "统一接口",
+        "frame": "We map them to [common interface] using [preprocessing]."
+      },
+      {
+        "role": "训练困难",
+        "frame": "A direct [training scheme] encounters [specific mismatch]."
+      },
+      {
+        "role": "训练机制",
+        "frame": "We use [objective/perturbation/sampling] to address this mismatch."
+      },
+      {
+        "role": "适配方式",
+        "frame": "For downstream [tasks], we [freeze/fine-tune/adapt] [components] using [available supervision]."
+      }
+    ]
+  },
+  {
+    "chapter": "experiments",
+    "id": "X-E1",
+    "title": "架构替换的受控比较",
+    "source_records": [
+      "E03-experiments"
+    ],
+    "use": "需要明确比较控制，不能仅参数量相近就声称完全公平。",
+    "slots": [
+      {
+        "role": "研究问题",
+        "frame": "We test whether [architecture choice] improves [task outcome]."
+      },
+      {
+        "role": "控制",
+        "frame": "We replace [component] while keeping [data, objective, and training settings] fixed."
+      },
+      {
+        "role": "资源条件",
+        "frame": "The compared models use [parameter/compute budgets], with [remaining difference] reported separately."
+      },
+      {
+        "role": "结果",
+        "frame": "Under this protocol, [method] obtains [metric] compared with [baseline value]."
+      },
+      {
+        "role": "有限结论",
+        "frame": "This comparison supports [bounded claim] in [tested setting]."
+      }
+    ]
+  },
+  {
+    "chapter": "experiments",
+    "id": "X-E2",
+    "title": "质量与真实效率双证据",
+    "source_records": [
+      "E05-conclusion",
+      "E07-experiments",
+      "E08-conclusion"
+    ],
+    "use": "加速结论必须带硬件、负载、基线；额外细节来自复现检查，不保证原文全部报告。",
+    "slots": [
+      {
+        "role": "测量条件",
+        "frame": "We measure [latency/throughput/memory] on [hardware] with [batch, input size, precision, and implementation]."
+      },
+      {
+        "role": "计时边界",
+        "frame": "The measurement includes [stages] and excludes [stages, if any]."
+      },
+      {
+        "role": "效率结果",
+        "frame": "Relative to [baseline configuration], [method] changes [cost] from [a] to [b]."
+      },
+      {
+        "role": "质量结果",
+        "frame": "Under the same [evaluation protocol], [quality metric] changes from [c] to [d]."
+      },
+      {
+        "role": "范围",
+        "frame": "The gain is largest in [condition] and is reduced when [observed bottleneck]."
+      }
+    ]
+  },
+  {
+    "chapter": "experiments",
+    "id": "X-E3",
+    "title": "机制型消融",
+    "source_records": [
+      "E08-experiments",
+      "E12-experiments",
+      "E13-experiments"
+    ],
+    "use": "逐个对照回答设计问题；如果交互未经测试，不断言独立贡献。",
+    "slots": [
+      {
+        "role": "假设",
+        "frame": "We examine whether [component] is responsible for [expected behavior]."
+      },
+      {
+        "role": "干预",
+        "frame": "We compare the full method with [removal/replacement], keeping [controls] fixed."
+      },
+      {
+        "role": "现象",
+        "frame": "Removing [component] changes [metric/visible behavior] by [result]."
+      },
+      {
+        "role": "解释",
+        "frame": "This result is consistent with [mechanistic explanation]."
+      },
+      {
+        "role": "交互（已测试才用）",
+        "frame": "The joint variant [result], suggesting that [components] interact under [condition]."
+      }
+    ]
+  },
+  {
+    "chapter": "experiments",
+    "id": "X-E4",
+    "title": "基准中的任务差异",
+    "source_records": [
+      "E09-experiments",
+      "E10-introduction"
+    ],
+    "use": "基准论文可以贡献规律，无须每个任务新SOTA。",
+    "slots": [
+      {
+        "role": "任务定义",
+        "frame": "For [task], the input is [input] and the target is [output]."
+      },
+      {
+        "role": "对照维度",
+        "frame": "We compare [single-source variants] and [combined variant] using [metric/protocol]."
+      },
+      {
+        "role": "观察",
+        "frame": "[Variant] performs best on [task/subset], whereas [other variant] is stronger on [other condition]."
+      },
+      {
+        "role": "解释",
+        "frame": "This pattern suggests that [information source] is useful when [task requirement]."
+      },
+      {
+        "role": "边界",
+        "frame": "The finding applies to [evaluated data and protocol], rather than all [broader tasks]."
+      }
+    ]
+  },
+  {
+    "chapter": "experiments",
+    "id": "X-E5",
+    "title": "人类偏好与物理真实性",
+    "source_records": [
+      "E11-experiments",
+      "E11-discussion"
+    ],
+    "use": "用户研究，不把更多偏好票自动解释为物理参数准确。",
+    "slots": [
+      {
+        "role": "评估目标",
+        "frame": "Participants compare [criterion A] and [criterion B] separately."
+      },
+      {
+        "role": "配对协议",
+        "frame": "Each pair uses matched [viewpoints/initial conditions], with [randomization]."
+      },
+      {
+        "role": "样本口径",
+        "frame": "The study includes [participants] and [judgments], with repeated responses handled by [analysis]."
+      },
+      {
+        "role": "结果",
+        "frame": "[Proportion/estimate] favors [method] for [criterion]."
+      },
+      {
+        "role": "解释边界",
+        "frame": "This indicates a perceptual preference under the study protocol; [physical quantity] is not directly measured."
+      }
+    ]
+  },
+  {
+    "chapter": "discussion",
+    "id": "X-D1",
+    "title": "现象—假说—未证实机制",
+    "source_records": [
+      "E03-experiments",
+      "E11-discussion",
+      "E12-experiments"
+    ],
+    "use": "适用于解释性文字；已有严格验证时可升级，但须给证据。",
+    "slots": [
+      {
+        "role": "具体观察",
+        "frame": "We observe [unexpected or conditional behavior] in [figure/table]."
+      },
+      {
+        "role": "可能机制",
+        "frame": "One possible explanation is [mechanism]."
+      },
+      {
+        "role": "依据",
+        "frame": "This explanation is consistent with [additional observation or cited finding]."
+      },
+      {
+        "role": "未排除因素",
+        "frame": "However, the current experiment does not isolate [alternative factor]."
+      },
+      {
+        "role": "后续验证（可选）",
+        "frame": "A targeted test of [variable] could distinguish these explanations."
+      }
+    ]
+  },
+  {
+    "chapter": "discussion",
+    "id": "X-D2",
+    "title": "表示／数据覆盖的边界",
+    "source_records": [
+      "E13-discussion",
+      "E12-discussion"
+    ],
+    "use": "局限须连接真实失败或范围，不写所有论文通用空话。",
+    "slots": [
+      {
+        "role": "依赖",
+        "frame": "The method relies on [representation, annotation, or initialization]."
+      },
+      {
+        "role": "失败条件",
+        "frame": "When [condition violates this dependency], it can produce [observed failure]."
+      },
+      {
+        "role": "机制联系",
+        "frame": "This is related to [missing constraint or coverage limitation]."
+      },
+      {
+        "role": "当前范围",
+        "frame": "Our current evidence is limited to [tested domain]."
+      },
+      {
+        "role": "扩展方向（可选）",
+        "frame": "Addressing [specific missing capability] is a direction for extending this scope."
+      }
+    ]
+  },
+  {
+    "chapter": "conclusion",
+    "id": "X-C1",
+    "title": "算法与实现双贡献收束",
+    "source_records": [
+      "E05-conclusion",
+      "E07-conclusion",
+      "E08-conclusion"
+    ],
+    "use": "保持简短，不重复全部实验表格，也不随样本复制宣传措辞。",
+    "slots": [
+      {
+        "role": "回收方法",
+        "frame": "We presented [method] for [task and constraint]."
+      },
+      {
+        "role": "机制",
+        "frame": "Its [core mechanism] enables [algorithmic effect], while [implementation] reduces [execution overhead]."
+      },
+      {
+        "role": "证据",
+        "frame": "Experiments on [scope] demonstrate [measured quality–cost result]."
+      },
+      {
+        "role": "意义（可选）",
+        "frame": "These results support [specific use or research direction] under [conditions]."
+      }
+    ]
+  },
+  {
+    "chapter": "conclusion",
+    "id": "X-C2",
+    "title": "资源与研究发现收束",
+    "source_records": [
+      "E10-conclusion",
+      "E09-abstract"
+    ],
+    "use": "不强行套模型性能段。",
+    "slots": [
+      {
+        "role": "资源",
+        "frame": "We introduced [dataset/benchmark] covering [scope]."
+      },
+      {
+        "role": "协议",
+        "frame": "The resource provides [measurements or tasks] with [evaluation structure]."
+      },
+      {
+        "role": "发现（有明确结果才用）",
+        "frame": "Our evaluation identifies [finding relevant to a research question]."
+      },
+      {
+        "role": "后续用途",
+        "frame": "It enables future studies of [question], with [known coverage limit] left for expansion."
+      }
+    ]
+  }
+]
