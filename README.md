@@ -1,128 +1,120 @@
 <div align="center">
 
-# God-C Writing
+# God-C Paper
 
-### 面向计算机科研论文的写作 Skill
+### 面向计算机科研论文的写作与投稿检查 Skills
 
-**CCF-A 写作流程 · 主张与证据链 · 去防御性表达 · 等义修辞微调**
+**写作：主张与证据链 · 审稿人视角 · 去防御性表达 ｜ 检查：格式 · 参考文献 · desk reject 风险**
 
-[安装](#安装到-codex) · [快速使用](#快速使用) · [工作流程](#工作流程) · [来源与许可](#来源与许可)
+[包含的 Skills](#包含的-skills) · [安装](#安装) · [快速使用](#快速使用) · [文件结构](#文件结构) · [来源与许可](#来源与许可)
 
 </div>
 
-`god-c-writing` 将四套论文写作资源整合为一个可独立安装的 Codex Skill。它可以根据研究材料起草或修改计算机论文，检查“主张—方法—证据”的连接，清理没有信息量的防御性措辞，并在用户明确要求时对成稿做严格等义的 LLM 审稿偏好微调。
+`god-c-paper` 收录两个配合使用的 Skill，覆盖一篇计算机论文从写作到投稿的最后两步：用 `god-c-writing` 把论文写清楚、写扎实，再用 `god-c-checker` 在投稿前逐项排查会让审稿人或程序委员会挑出毛病的问题。两个 Skill 都兼容 Codex 和 Claude Code，可单独安装。
 
-Skill 的目标是让稿件准确、清楚、可核查。所有建议都以用户提供的研究事实、真实实验和必要披露为边界。
+## 包含的 Skills
 
-## 能帮你做什么
-
-| 能力 | 适用任务 | 主要资源 |
+| Skill | 用途 | 主要能力 |
 | --- | --- | --- |
-| **计算机论文写作** | 摘要、引言、方法、实验、相关工作、结论的起草、改写、压缩，以及审稿回复；按目标 CCF-A venue 的读者关注点调整叙述 | [CCF 写作模式](references/ccf-writing.md) 与 [分节资料](references/ccf/) |
-| **论证链与章节模板** | 将核心主张、关键困难、设计和真实证据对应起来；为 AI 和 AI＋图形学论文选用七个章节的可填写模板 | [论证链](references/ai-graphics/argument-chain.md) 与 [模板索引](references/ai-graphics/templates.md) |
-| **审稿人视角与 AI 稿自查** | 先讲为什么做再讲怎么做，引言挑战、方法、实验、结论一一对应；排查自造术语、未定义缩写、空洞图注、未引用的附录、未核实的参考文献、碎片化分段和绕圈表达 | [审稿人视角](references/reader-first.md) |
-| **去防御性写作** | 删除空泛道歉、假想审稿人问答和自我削弱句，突出已被证据支持的贡献，同时保留实质局限与不利结果 | [去防御性写作](references/anti-defensive.md) |
-| **LLM 审稿偏好微调** | 对已经完成普通修订的稿件，在科学含义不变的候选表达之间做小范围选择；逐处核对结果、比较对象、范围与不确定性 | [策略卡](references/reviewer/strategies.md) 与 [研究笔记](references/reviewer/research.md) |
+| [**god-c-writing**](god-c-writing/) | 起草、修改、压缩、重构 CCF-A 与 AI/AI＋图形学论文 | “主张 → 关键困难 → 设计 → 证据”论证链；审稿人视角写作（先讲为什么再讲怎么做、全文一条主线、不为显得创新堆复杂度）；AI 稿九类典型问题自查；去防御性表达；成稿后的等义修辞微调 |
+| [**god-c-checker**](god-c-checker/) | 投稿前的最后检查，默认只出报告不改稿 | 按目标会议当年官方规则核对页数、模板、匿名、标题大小写、图表名与参考文献格式；desk reject 风险筛查；错别字、标点、LaTeX 错误、图表提及顺序、缩写全称、术语与数学符号统一、数据与逻辑一致性、参考文献逐条核实、套话与防御性写作统计 |
 
-可只使用其中一个能力。例如，要求“只改这段 Method”时无需重做全文规划；要求“只检查逻辑”时可仅交付诊断。
+`god-c-checker` 附带只读脚本 `scripts/check_tex.py`，可自动发现未定义引用、文字溢出页边距、图表首次提及顺序颠倒、未被引用的图表与附录、缩写首次出现未写全称、引用缺失或多余的文献、模板版式被修改、可能泄露身份的写法等问题；脚本结果作为线索，由 Skill 结合上下文人工确认。
 
-## 安装到 Codex
+## 安装
 
-需要 Git。将**整个仓库**克隆到 Codex 的个人 skills 目录，确保 `SKILL.md` 最终位于 `$CODEX_HOME/skills/god-c-writing/SKILL.md`；未设置 `CODEX_HOME` 时使用 `~/.codex/skills/god-c-writing/SKILL.md`。如果已有同名目录，请先保留其中的个人修改，再更新安装。
+需要 Git。克隆仓库后，把需要的 Skill 文件夹复制到对应工具的个人 skills 目录，使 `SKILL.md` 位于 `<skills 目录>/<skill 名>/SKILL.md`。
+
+| 工具 | 个人 skills 目录 |
+| --- | --- |
+| Codex | `$CODEX_HOME/skills`，未设置时为 `~/.codex/skills` |
+| Claude Code | `~/.claude/skills` |
 
 **macOS / Linux**
 
 ```bash
+git clone https://github.com/city59/god-c-paper.git
+# Codex
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-git clone https://github.com/city59/god-c-writing.git \
-  "${CODEX_HOME:-$HOME/.codex}/skills/god-c-writing"
+cp -r god-c-paper/god-c-writing god-c-paper/god-c-checker "${CODEX_HOME:-$HOME/.codex}/skills/"
+# Claude Code
+mkdir -p ~/.claude/skills
+cp -r god-c-paper/god-c-writing god-c-paper/god-c-checker ~/.claude/skills/
 ```
 
 **Windows PowerShell**
 
 ```powershell
-$skillRoot = if ($env:CODEX_HOME) { Join-Path $env:CODEX_HOME 'skills' } else { Join-Path $HOME '.codex\skills' }
-New-Item -ItemType Directory -Path $skillRoot -Force | Out-Null
-git clone https://github.com/city59/god-c-writing.git (Join-Path $skillRoot 'god-c-writing')
+git clone https://github.com/city59/god-c-paper.git
+# Codex
+$codexSkills = if ($env:CODEX_HOME) { Join-Path $env:CODEX_HOME 'skills' } else { Join-Path $HOME '.codex\skills' }
+New-Item -ItemType Directory -Path $codexSkills -Force | Out-Null
+Copy-Item -Recurse god-c-paper\god-c-writing, god-c-paper\god-c-checker $codexSkills
+# Claude Code
+$claudeSkills = Join-Path $HOME '.claude\skills'
+New-Item -ItemType Directory -Path $claudeSkills -Force | Out-Null
+Copy-Item -Recurse god-c-paper\god-c-writing, god-c-paper\god-c-checker $claudeSkills
 ```
 
-安装后重新打开 Codex 会话，在请求中写 `$god-c-writing` 即可调用。核心内容是 Markdown 指令和参考资料；可选的文风检查脚本需要 Python 3。
+如果目标目录已有同名 Skill，请先保留其中的个人修改再覆盖。安装后重新打开会话：Codex 中用 `$god-c-writing` / `$god-c-checker` 调用，Claude Code 中用 `/god-c-writing` / `/god-c-checker` 调用，也可以直接描述需求让其自动触发。核心内容是 Markdown 指令和参考资料；可选脚本需要 Python 3.9+，`god-c-checker` 的编译与 PDF 检查需要本地 TeX 发行版（`latexmk`、`pdfinfo`、`pdffonts`）。
 
 ## 快速使用
 
-### 从研究材料写论文
+### 写作与修改（god-c-writing）
 
 ```text
-使用 $god-c-writing 帮我写论文的 Introduction 和 Experiments。
-
-研究问题、输入与输出：[…]
-最接近的已有工作及差异：[…，附可靠资料]
-方法的核心设计：[…]
-已经完成的实验、协议、数值和表格：[…]
-不利结果与已知适用边界：[…]
-目标 venue、年份、语言和篇幅：[…]
-
-先建立简短的“主张 → 关键困难 → 设计 → 证据”链，再写正文。
-缺少的事实请标记[待补]，不要编造引用或实验。
+使用 god-c-writing 修改这份稿件的摘要和引言。
+保留数值、引用键、比较条件与真实局限；按审稿人视角检查主线是否贯通，
+清理防御性表达。请直接给替换文本，并说明哪些主张仍缺证据。
 ```
 
-### 修改已有稿件
+更多用法见 [god-c-writing 说明](god-c-writing/README.md)。
+
+### 投稿前检查（god-c-checker）
 
 ```text
-使用 $god-c-writing 修改这份稿件的摘要和引言。
-保留数值、引用键、比较条件与真实局限；调整段落逻辑，清理防御性表达。
-请直接给替换文本，并说明哪些主张仍缺证据。
+使用 god-c-checker 对 D:\papers\mypaper 做投稿前最后检查，
+目标会议 CVPR 2027，review 阶段。
+检查错别字、标点遗漏、LaTeX 错误、图表按顺序提及、大小写、页边距、
+参考文献、缩写全称、图表与数据错误；核对标题大小写、图表名格式和
+参考文献格式是否符合该会议要求；排查 desk reject 风险和防御性写作。
 ```
 
-### 对成稿做严格等义微调
-
-```text
-使用 $god-c-writing 的 LLM 审稿偏好策略，检查这份已经定稿的摘要。
-只在意思完全不变的表达之间做小幅改写；保留所有实验结果、范围、
-比较对象、不确定性和不利发现。逐处列出改写前后及等义核对结果。
-```
-
-此模式处理表达选择，不预测实际审稿分数或录用概率。
-
-## 工作流程
-
-1. 确认交付物、目标读者、现有稿件及证据；只读取当前任务相关的参考资料。
-2. 对起草或结构修订建立“主张 → 关键困难 → 设计 → 证据”链，并让章节、图表和实验各自承担明确的论证职责。
-3. 检查冗余的防御性表达，同时保留读者判断结论所需的限制、负面结果和关键假设。
-4. 仅在明确请求完整融合流程或 LLM 审稿偏好微调时，对已完成的稿件应用局部等义改写，并逐处核对科学含义。
-5. 核对跨章节一致性、引文、数值、LaTeX 结构和目标 venue 的**当年官方**格式与政策。
-
-可选脚本会标出值得人工复核的机械或防御性表达，不会修改原稿，也不以零告警证明论文质量：
+单独运行检查脚本：
 
 ```bash
-python scripts/check_prose_quality.py paper.tex --scope paper
+python god-c-checker/scripts/check_tex.py main.tex --log main.log --bib refs.bib
 ```
 
 ## 文件结构
 
 ```text
-god-c-writing/
-├── SKILL.md                         # 入口、任务路由与科学写作边界
-├── references/
-│   ├── ccf-writing.md               # 计算机论文写作流程
-│   ├── ccf/                         # 分节、venue、实验与压缩资料
-│   ├── ai-graphics/                 # 论证链、七章模板与参考资料
-│   ├── anti-defensive.md            # 去防御性表达
-│   ├── reader-first.md              # 审稿人视角与 AI 稿典型问题
-│   └── reviewer/                    # 等义修辞策略及研究笔记
-├── scripts/check_prose_quality.py  # 只读文风检查
-└── licenses/                        # 上游来源与许可说明
+god-c-paper/
+├── god-c-writing/
+│   ├── SKILL.md                     # 入口、任务路由与科学写作边界
+│   ├── README.md                    # 写作 Skill 详细说明
+│   ├── references/                  # CCF 写作、论证链、审稿人视角、去防御性、等义修辞
+│   ├── scripts/check_prose_quality.py
+│   └── licenses/                    # 上游来源与许可说明
+└── god-c-checker/
+    ├── SKILL.md                     # 检查流程、判定规则与报告格式
+    ├── references/
+    │   ├── checklist.md             # 14 类逐项检查清单
+    │   ├── desk-reject.md           # desk reject 风险清单
+    │   ├── venue-format.md          # 标题大小写、图表名、参考文献格式惯例
+    │   └── venue-guides/            # 110 个会议的本地格式指南
+    └── scripts/
+        ├── check_tex.py             # LaTeX 机械检查（只读）
+        └── check_prose_quality.py   # 套话与防御性表达检查（只读）
 ```
 
-## 科学写作边界
+## 使用边界
 
-- 不编造实验、数值、文献、基线或已完成的工作；区分事实、推断和计划。
-- 不通过删去不利结果、关键假设或实质局限来制造优势。
-- “可能”“初步”“仅在某条件下”等词若承载科学含义，不作为普通赘词删除。
-- 目标 venue 的页数、匿名、模板和 AI 使用政策会变化，提交前须以对应年份的官方要求核验。
+- 不编造实验、数值、文献或已完成的工作；查不到的参考文献标为“无法核实”，不自行补全字段。
+- 不通过删去不利结果、关键假设或实质局限来制造优势；必要的限定不算防御性写作。
+- 会议的页数、匿名、模板、补充材料和 AI 使用政策每年都会变化，结论必须以目标年份的官方要求核验；本地 venue 指南只作线索。
+- `god-c-checker` 只检查，不提交、不上传；不对审稿结果、评分或录用率作出任何保证。
 
 ## 来源与许可
 
-本 Skill 整合了用户已有的 CCF-A 写作 Skill 家族，以及 [AI Paper Writing Skill](https://github.com/Fasuiker/ai-graphics-paper-writing)、[Game the LLM Reviewer](https://github.com/Michael-Jiahao-Zhang/game-the-llm-reviewer) 和 [Anti-Defensive Writing](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill) 的适用写作资源。各部分的来源、改编情况和随附许可见 [licenses/SOURCES.md](licenses/SOURCES.md)。随附的上游许可文件分别适用于其对应的来源材料；本组合仓库没有统一许可证。
-
-本仓库没有对审稿结果、评分或录用率作出保证。
+`god-c-writing` 整合了作者已有的 CCF-A 写作 Skill 家族，以及 [AI Paper Writing Skill](https://github.com/Fasuiker/ai-graphics-paper-writing)、[Game the LLM Reviewer](https://github.com/Michael-Jiahao-Zhang/game-the-llm-reviewer) 和 [Anti-Defensive Writing](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill) 的适用写作资源，来源与随附许可见 [god-c-writing/licenses/SOURCES.md](god-c-writing/licenses/SOURCES.md)。`god-c-checker` 基于作者已有的 CCF 投稿检查 Skill 与其 venue 指南重写扩展。随附的上游许可文件分别适用于其对应的来源材料；本组合仓库没有统一许可证。
