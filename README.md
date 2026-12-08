@@ -20,6 +20,7 @@ Skill 的目标是让稿件准确、清楚、可核查。所有建议都以用�
 | --- | --- | --- |
 | **计算机论文写作** | 摘要、引言、方法、实验、相关工作、结论的起草、改写、压缩，以及审稿回复；按目标 CCF-A venue 的读者关注点调整叙述 | [CCF 写作模式](references/ccf-writing.md) 与 [分节资料](references/ccf/) |
 | **论证链与章节模板** | 将核心主张、关键困难、设计和真实证据对应起来；为 AI 和 AI＋图形学论文选用七个章节的可填写模板 | [论证链](references/ai-graphics/argument-chain.md) 与 [模板索引](references/ai-graphics/templates.md) |
+| **审稿人视角与 AI 稿自查** | 先讲为什么做再讲怎么做，引言挑战、方法、实验、结论一一对应；排查自造术语、未定义缩写、空洞图注、未引用的附录、未核实的参考文献、碎片化分段和绕圈表达 | [审稿人视角](references/reader-first.md) |
 | **去防御性写作** | 删除空泛道歉、假想审稿人问答和自我削弱句，突出已被证据支持的贡献，同时保留实质局限与不利结果 | [去防御性写作](references/anti-defensive.md) |
 | **LLM 审稿偏好微调** | 对已经完成普通修订的稿件，在科学含义不变的候选表达之间做小范围选择；逐处核对结果、比较对象、范围与不确定性 | [策略卡](references/reviewer/strategies.md) 与 [研究笔记](references/reviewer/research.md) |
 
@@ -107,6 +108,7 @@ god-c-writing/
 │   ├── ccf/                         # 分节、venue、实验与压缩资料
 │   ├── ai-graphics/                 # 论证链、七章模板与参考资料
 │   ├── anti-defensive.md            # 去防御性表达
+│   ├── reader-first.md              # 审稿人视角与 AI 稿典型问题
 │   └── reviewer/                    # 等义修辞策略及研究笔记
 ├── scripts/check_prose_quality.py  # 只读文风检查
 └── licenses/                        # 上游来源与许可说明
