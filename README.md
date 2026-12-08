@@ -114,7 +114,3 @@ god-c-paper/
 - 不通过删去不利结果、关键假设或实质局限来制造优势；必要的限定不算防御性写作。
 - 会议的页数、匿名、模板、补充材料和 AI 使用政策每年都会变化，结论必须以目标年份的官方要求核验；本地 venue 指南只作线索。
 - `god-c-checker` 只检查，不提交、不上传；不对审稿结果、评分或录用率作出任何保证。
-
-## 来源与许可
-
-`god-c-writing` 整合了作者已有的 CCF-A 写作 Skill 家族，以及 [AI Paper Writing Skill](https://github.com/Fasuiker/ai-graphics-paper-writing)、[Game the LLM Reviewer](https://github.com/Michael-Jiahao-Zhang/game-the-llm-reviewer) 和 [Anti-Defensive Writing](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill) 的适用写作资源，来源与随附许可见 [god-c-writing/licenses/SOURCES.md](god-c-writing/licenses/SOURCES.md)。`god-c-checker` 基于作者已有的 CCF 投稿检查 Skill 与其 venue 指南重写扩展。随附的上游许可文件分别适用于其对应的来源材料；本组合仓库没有统一许可证。
