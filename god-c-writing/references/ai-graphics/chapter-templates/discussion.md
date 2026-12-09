@@ -5,9 +5,39 @@
 每个段落都列出支持其功能的证据记录。原文具体写法与通用化后的填空表达是两层：前者可核对，后者是写作工具。当前语料集中于 AI＋图形学；迁移到一般 AI 时仅使用任务、缺口、机制、监督、评估等不依赖几何对象的功能，不将几何约束或图形学指标作为必选项。
 
 ## 如何选择
-使用通用问题段；根据实际限制选信息条件、依赖模型或适用域。可放独立章节、实验末尾或结论后，不强制增加章节。
+Discussion 不是重复 Results，而要回答这些结果改变了我们对问题的什么认识。先按实际情况使用 D-INSIGHT、D-POSITION、D-MECH、D-IMPACT 提炼发现、定位、机制与意义，再用下列限制段落说明局限；检验标准是读者读完后比只读 Results 理解得更深一层。总体写法见 [五问主线与分节写法](../../section-craft.md#六discussion不是重复而是升华)。限制段落使用通用问题段；根据实际限制选信息条件、依赖模型或适用域。可放独立章节、实验末尾或结论后，不强制增加章节。
 
 ## 可直接填写的模板
+
+#### D-INSIGHT · 提炼一般规律
+
+依据：写作原则抽象，不是样本统计；D-POSITION、D-MECH、D-IMPACT 同。
+
+| 句槽 | 这一句写什么 | 可填写句式 |
+|---|---|---|
+| S1 | 核心发现 | Taken together, our results indicate that [general pattern] under [conditions]. |
+| S2 | 超出单个实验的含义 | Rather than [narrow reading], this points to [broader regularity supported by multiple results]. |
+
+#### D-POSITION · 与已有认识的关系
+
+| 句槽 | 这一句写什么 | 可填写句式 |
+|---|---|---|
+| S1 | 支持、修正或挑战 | This finding [supports / refines / challenges] the view that [prior understanding] [citations]. |
+| S2 | 具体差别 | In particular, [prior assumption] does not hold when [condition], as shown in [evidence]. |
+
+#### D-MECH · 潜在机制
+
+| 句槽 | 这一句写什么 | 可填写句式 |
+|---|---|---|
+| S1 | 已验证部分 | [Controlled evidence] shows that [verified effect]. |
+| S2 | 合理解释 | We hypothesize that [mechanism], consistent with [theory or observation]; [what would confirm it]. |
+
+#### D-IMPACT · 具体意义
+
+| 句槽 | 这一句写什么 | 可填写句式 |
+|---|---|---|
+| S1 | 决策或设计启示 | For [practitioners or researchers working on X], this suggests [concrete decision or design choice]. |
+| S2 | 值得做的后续问题 | A direct next question is whether [specific open question], which requires [evidence]. |
 
 #### D-FAIL · 实际失败及原因
 

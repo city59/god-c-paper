@@ -5,7 +5,7 @@
 每个段落都列出支持其功能的证据记录。原文具体写法与通用化后的填空表达是两层：前者可核对，后者是写作工具。当前语料集中于 AI＋图形学；迁移到一般 AI 时仅使用任务、缺口、机制、监督、评估等不依赖几何对象的功能，不将几何约束或图形学指标作为必选项。
 
 ## 如何选择
-使用通用主题段即可，不另造领域分类模板。主题由最相关的设计选择决定，例如表示、监督或控制方式；每个主题通常使用一个或多个下列段落。
+使用通用主题段即可，不另造领域分类模板。按问题、研究路线或关键假设划分已有工作，每类说明：试图解决什么问题、共同思想、已获得的重要认识、有实质意义的边界、与本文的关系。不写“A 提出、B 改进、C 又提出”的流水账；不在每段末尾机械补一句“然而，这项研究没有考虑我们的问题”。RW-P 的 S4 只在与本文最相关的一两条研究线使用，其余主题段以 S3 收束。详见 [五问主线与分节写法](../../section-craft.md#三文献综述梳理前人走过的路)。主题由最相关的设计选择决定，例如表示、监督或控制方式；每个主题通常使用一个或多个下列段落。
 
 ## 可直接填写的模板
 
@@ -18,7 +18,7 @@
 | S1 | 界定研究线 | Research on [relevant topic] has explored [main approach families] [citations]. |
 | S2 | 代表性能力 | [Representative approaches] use [principle] to achieve [supported capability] [citations]. |
 | S3 | 发展或取舍 | [Other approaches] address [requirement], with [documented assumption or trade-off] [citations]. |
-| S4 | 与本文实质联系 | Our setting differs in [input/output/supervision/assumption], motivating [specific design choice]. |
+| S4 | 与本文实质联系（仅用于最相关的一两条研究线） | Our setting differs in [input/output/supervision/assumption], motivating [specific design choice]. |
 
 #### RW-CLOSE · 最接近工作的比较段
 

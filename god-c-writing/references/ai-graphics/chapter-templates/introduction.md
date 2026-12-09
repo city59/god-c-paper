@@ -5,7 +5,7 @@
 每个段落都列出支持其功能的证据记录。原文具体写法与通用化后的填空表达是两层：前者可核对，后者是写作工具。当前语料集中于 AI＋图形学；迁移到一般 AI 时仅使用任务、缺口、机制、监督、评估等不依赖几何对象的功能，不将几何约束或图形学指标作为必选项。
 
 ## 如何选择
-选择一条主线，不把五套串起来。A 工作流程／任务输入；B 技术瓶颈；C 表示；D 监督与泛化；E 完整系统。A—D 是多篇共有功能加实际段落实例，E 暂为单篇抽象。下列段落数量是可填写组织方案，依据与调序说明明确给出；不是所有论文的段数统计。
+选择一条主线，不把五套串起来。无论哪种入口，都要做到：关键问题段具体且有文献或数据支撑，不为制造动机凭空贬低已有工作；收束处概括主要发现及其意义，让读者知道本文增加了什么新知识（见 I-END 的 S3/S4）。检验：读完引言，读者是否自然想知道作者如何解决这个缺口。总体写法见 [五问主线与分节写法](../../section-craft.md#二引言抛出谜题建立冲突)。A 工作流程／任务输入；B 技术瓶颈；C 表示；D 监督与泛化；E 完整系统。A—D 是多篇共有功能加实际段落实例，E 暂为单篇抽象。下列段落数量是可填写组织方案，依据与调序说明明确给出；不是所有论文的段数统计。
 
 ## 可直接填写的模板
 
@@ -245,6 +245,8 @@
 |---|---|---|
 | S1 | 证据预告 | Experiments on [tasks/data] evaluate [main claims] and demonstrate [supported result]. |
 | S2 | 贡献项句式，可对真实独立贡献重复 | We introduce [specific artifact or mechanism] that enables [verified capability]. |
+| S3 | 主要发现（Finding） | Our results show that [central finding] under [conditions]. |
+| S4 | 新认识（So what） | This finding suggests [how it changes the understanding of the original problem or informs a concrete decision]. |
 
 ## 附：证据与原文实例
 

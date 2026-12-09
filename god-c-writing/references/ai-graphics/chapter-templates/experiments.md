@@ -5,7 +5,7 @@
 每个段落都列出支持其功能的证据记录。原文具体写法与通用化后的填空表达是两层：前者可核对，后者是写作工具。当前语料集中于 AI＋图形学；迁移到一般 AI 时仅使用任务、缺口、机制、监督、评估等不依赖几何对象的功能，不将几何约束或图形学指标作为必选项。
 
 ## 如何选择
-通用实验段落可以直接填；整章顺序根据主张选择：输入／协议先行，或先展示应用再比较。不得因为模板存在就声称完成了消融、用户研究或泛化实验。
+Results 不是图表说明书：定位图表后，还要说明最重要的现象、是否符合原假设、不同条件下是否一致、可能的解释，以及它对后续问题意味着什么（见 E-RESULT 的 S5—S8，按实际情况取用）。结论须与证据类型匹配，例如仅有性能差异时不能宣称证明了内在机制，对照表见 [五问主线与分节写法](../../section-craft.md#五结果让证据逐步推进论证)。通用实验段落可以直接填；整章顺序根据主张选择：输入／协议先行，或先展示应用再比较。不得因为模板存在就声称完成了消融、用户研究或泛化实验。
 
 ## 可直接填写的模板
 
@@ -39,6 +39,10 @@
 | S2 | 主要观察 | [Method] achieves [verified result] on [metric or outcome]. |
 | S3 | 确有取舍时 | Under [other condition/metric], however, [verified trade-off]. |
 | S4 | 解释范围 | These observations support [bounded conclusion tied to the task]. |
+| S5 | 与原假设的关系 | This is consistent with / contrary to our hypothesis that [hypothesis]. |
+| S6 | 跨条件一致性 | The trend holds across [conditions] / reverses when [condition]. |
+| S7 | 可能解释（标明证据强度） | A likely explanation is [mechanism], supported by [evidence] / which we have not verified. |
+| S8 | 推进论证 | This suggests [implication for the next question], which we examine in Sec. [reference]. |
 
 #### E-ABL · 消融／设计选择段
 

@@ -60,6 +60,10 @@ Adjust by venue family:
 - HCI papers need research questions, participants, procedure, measures, ethics, and analysis method.
 - Database/mining papers need problem formalization, algorithm details, complexity, datasets, baselines, and scalability analysis.
 
+## Allocate By Scientific Task
+
+Page share must follow each part's scientific task, not habit. Avoid a top-heavy paper: long background and related work followed by a few paragraphs on the key findings. A simple method does not need extra equations to look complex. When mechanism analysis is the core contribution, give the mechanism its space instead of spending it on leaderboard tables. Before finalizing, check that the longest parts carry the most important scientific content, and that background plus related work is not much longer than findings plus analysis unless the venue requires it.
+
 ## Expansion Before Compression
 
 If a full manuscript is under target, expand in this order:
