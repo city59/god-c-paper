@@ -123,6 +123,63 @@ ALLOWED_PARENS = re.compile(
 )
 
 
+# Hyphenated compounds that are standard across CS papers (house-style.md rule 5).
+STANDARD_HYPHENATED = {
+    "state-of-the-art", "end-to-end", "real-time", "real-world", "large-scale", "small-scale",
+    "fine-tuning", "fine-tuned", "fine-tune", "fine-grained", "coarse-to-fine", "coarse-grained",
+    "zero-shot", "few-shot", "one-shot", "self-supervised", "semi-supervised", "self-attention",
+    "self-supervision", "pre-trained", "pre-training", "pre-train", "post-training", "post-processing",
+    "pre-processing", "multi-head", "multi-scale", "multi-task", "multi-modal", "multi-view",
+    "multi-agent", "multi-step", "multi-label", "multi-class", "cross-attention", "cross-entropy",
+    "cross-validation", "cross-domain", "cross-modal", "cross-lingual", "trade-off", "trade-offs",
+    "long-term", "short-term", "long-range", "long-tail", "long-tailed", "high-resolution",
+    "low-resolution", "high-dimensional", "low-dimensional", "high-level", "low-level", "high-quality",
+    "top-k", "open-source", "open-set", "open-vocabulary", "closed-form", "ground-truth", "well-known",
+    "so-called", "non-linear", "non-trivial", "non-convex", "in-context", "out-of-distribution",
+    "in-distribution", "plug-and-play", "encoder-decoder", "sequence-to-sequence", "text-to-image",
+    "image-to-image", "text-to-speech", "text-to-video", "image-to-text", "k-means", "k-nearest",
+    "nearest-neighbor", "step-by-step", "data-driven", "learning-based", "rule-based", "task-specific",
+    "domain-specific", "hand-crafted", "point-wise", "pixel-wise", "element-wise", "layer-wise",
+    "channel-wise", "per-pixel", "single-view", "two-stage", "one-stage", "black-box", "white-box",
+    "trial-and-error", "follow-up", "built-in", "up-to-date", "first-order", "second-order",
+    "higher-order", "co-occurrence", "re-identification", "re-ranking", "key-value",
+    "question-answering", "vision-language", "chain-of-thought", "mixture-of-experts", "human-in-the-loop",
+    "off-the-shelf", "on-device", "on-policy", "off-policy", "model-based", "model-free",
+    "instruction-tuned", "instruction-tuning", "max-pooling", "mean-squared", "least-squares",
+    "time-series", "life-long", "on-the-fly", "user-friendly", "general-purpose", "full-scale",
+}
+
+
+NUMBER_WORDS = {
+    "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
+    "single", "double", "triple", "dual", "half", "quarter", "first", "second", "third",
+}
+
+
+def _hyphen_issues(text: str) -> list:
+    found: dict = {}
+    for match in re.finditer(r"(?<![\w\\-])[A-Za-z]+(?:-[A-Za-z]+)+(?![\w-])", text):
+        word = match.group(0)
+        parts = word.split("-")
+        # Proper names (GPT, R-CNN, BERT-base) carry capitals beyond the first letter.
+        if any(sum(c.isupper() for c in p) > 1 or (i > 0 and p[:1].isupper()) for i, p in enumerate(parts)):
+            continue
+        if word.lower() in STANDARD_HYPHENATED:
+            continue
+        # Number-plus-unit modifiers such as "three-layer" are grammatical, not coined.
+        if parts[0].lower() in NUMBER_WORDS:
+            continue
+        entry = found.setdefault(word.lower(), {"line": _line_number(text, match.start()), "count": 0})
+        entry["count"] += 1
+    return [{
+        "code": "hyphenated_compound",
+        "severity": "warning",
+        "line": info["line"],
+        "text": word,
+        "message": f"Coined hyphenated compound ({info['count']}x); rewrite as a phrase or clause unless it is a standard field term, proper name, or formally defined method name.",
+    } for word, info in found.items()]
+
+
 def _blank(match: re.Match) -> str:
     return re.sub(r"[^\n]", " ", match.group(0))
 
@@ -154,6 +211,7 @@ def _house_style_issues(prose: str) -> list:
             "text": match.group(0)[:80],
             "message": "Turn the parenthetical into a clause or sentence; state sources directly, e.g. 'As shown in [12]'.",
         })
+    issues.extend(_hyphen_issues(re.sub(r"\\[A-Za-z]+\*?(?:\[[^\]]*\])?\{[^}]*\}|\\[A-Za-z]+", _blank, text)))
     for match in CITE_RE.finditer(prose):
         keys = [k for k in match.group(1).split(",") if k.strip()]
         if len(keys) >= 4:

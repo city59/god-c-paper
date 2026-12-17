@@ -1,4 +1,4 @@
-# 硬性文风规则：标点、括号、引用与相关工作叙述
+# 硬性文风规则：标点、括号、引用、相关工作叙述与连字符复合词
 
 适用于本 Skill 起草或修改的所有正文，中英文稿件均适用。这些规则优先于本 Skill 其他文件中较宽松的文风建议，例如“分号密度只作提示”。用户在具体请求中给出的不同要求仍然优先。改写时不改变科学含义、数值、引用键和必要限定。
 
@@ -35,6 +35,23 @@
 - 段首用一句话交代这条研究线要解决的问题，段尾说明这条线目前推进到哪里、还有什么未解决。只在与本文最相关的一两条研究线点明与本文的关系。
 - 相关工作中不使用列表或表格代替叙述；对比表格可以放在正文其他位置或附录。
 
-## 5. 自查
+## 5. 不用自创的连字符复合词
 
-起草或修改完成后运行 `scripts/check_prose_quality.py`。它会逐处标出正文中的冒号、分号、括号以及集中在段末或单句堆叠的引用，结合上下文判断是否属于上面的保留情况。相关工作的叙述性与衔接需要人工通读检查。
+AI 稿常把几个词用连字符拼成新的修饰语，例如 `structure-aware`、`geometry-consistent`、`token-level-guided`、`physics-informed-adaptive`。这类词读者需要自行拆解，含义也不精确。改写成短语或从句，把关系说清楚。
+
+| 原写法 | 改写 |
+| --- | --- |
+| a structure-aware encoder | an encoder that accounts for the input structure |
+| a geometry-consistent loss | a loss that enforces geometric consistency |
+| the uncertainty-guided sampling strategy | a sampling strategy guided by prediction uncertainty |
+| 结构-语义-协同模块 | 同时利用结构信息与语义信息的模块 |
+
+**可以保留的情况**：
+- 领域通用的标准写法，如 `state-of-the-art`、`end-to-end`、`real-time`、`large-scale`、`fine-tuning`、`zero-shot`、`few-shot`、`self-supervised`、`pre-trained`、`multi-head`、`cross-attention`、`trade-off`、`ground-truth`、`encoder-decoder`、`real-world`。判断标准是该写法在目标领域的多篇论文中以同一形式出现，而不是本文第一次组合。
+- 已有的专有名称，如 `GPT-4`、`BERT-base`、`Mask R-CNN`、`k-means`。
+- 本文正式定义并全文统一使用的方法名或模块名。即便如此，也优先选择不需要连字符的名称。
+- 英语语法要求的前置复合修饰，例如数字加单位 `a 3-layer network`。
+
+## 6. 自查
+
+起草或修改完成后运行 `scripts/check_prose_quality.py`。它会逐处标出正文中的冒号、分号、括号以及集中在段末或单句堆叠的引用，并列出不在常用标准词表中的连字符复合词，结合上下文判断是否属于上面的保留情况。相关工作的叙述性与衔接需要人工通读检查。
