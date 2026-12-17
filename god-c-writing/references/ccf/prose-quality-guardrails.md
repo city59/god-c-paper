@@ -24,6 +24,7 @@ Avoid these unless the venue, discipline, or user explicitly requires them:
 - Label-heavy writing: `Q1`, `Q2`, `C1`, `C2`, `RQ1`, `H1`, `P1`, or similar symbols in running prose. Use natural names such as "the invariance question" or "the efficiency claim". If labels are necessary for a study, define them once and keep them out of ordinary narrative.
 - Formula and theorem dumping: dense theorem blocks, equation chains, or notation-heavy paragraphs without explanation. Each theorem, equation, and symbol must answer a specific question in the story.
 - Abstracts that are mostly numbers: numbers should validate the contribution, not replace motivation, insight, method, and scope.
+- Colons, semicolons, and parenthetical asides in running prose. Rewrite them as full sentences or clauses unless they are required, for example in equations. See `../house-style.md`.
 - Punctuation as structure: repeated quotation marks, colon chains, em-dash interruptions, slash stacks, arrows, or bracketed labels used instead of sentences.
 - Overlong compound sentences that carry several unrelated ideas. Split when a sentence contains more than one claim, mechanism, and evidence item.
 - Strange symbols replacing natural language: arrows, mathematical shorthand, custom markers, or abbreviations that are not needed for the method.

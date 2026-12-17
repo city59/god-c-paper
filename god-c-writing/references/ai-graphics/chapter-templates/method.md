@@ -387,7 +387,7 @@ Texture-GS 解释欠约束并采用两阶段学习；NeRF-Texture 明确按表�
 | S2 | 分解 | We express [quantity] as [tractable part] plus [remaining part]. |
 | S3 | 精确部分 | The first term can be evaluated [analytically/exactly] because [property]. |
 | S4 | 近似部分 | We approximate the remaining term using [algorithm and approximation order]. |
-| S5 | 保证与定位（可选） | [Theorem reference] establishes [property] under [conditions]; [appendix] provides the proof. |
+| S5 | 保证与定位（可选） | [Theorem reference] establishes [property] under [conditions], and [appendix] provides the proof. |
 | S6 | 实践条件 | In implementation, [step/parameter choice] controls [tradeoff]. |
 
 ### X-M2 · 动机实验到可部署设计

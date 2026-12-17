@@ -30,7 +30,7 @@ Discussion 不是重复 Results，而要回答这些结果改变了我们对问�
 | 句槽 | 这一句写什么 | 可填写句式 |
 |---|---|---|
 | S1 | 已验证部分 | [Controlled evidence] shows that [verified effect]. |
-| S2 | 合理解释 | We hypothesize that [mechanism], consistent with [theory or observation]; [what would confirm it]. |
+| S2 | 合理解释 | We hypothesize that [mechanism], which is consistent with [theory or observation] and could be confirmed by [test]. |
 
 #### D-IMPACT · 具体意义
 

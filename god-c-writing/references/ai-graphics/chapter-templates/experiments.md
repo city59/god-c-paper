@@ -27,7 +27,7 @@ Results 不是图表说明书：定位图表后，还要说明最重要的现象
 |---|---|---|
 | S1 | 数据设定 | We evaluate on [datasets] using [training/test split and input conditions]. |
 | S2 | 基线 | We compare with [baselines], adapting [necessary components] for [target task]. |
-| S3 | 可比条件 | All compared methods use [shared conditions]; [actual differences] are reported separately. |
+| S3 | 可比条件 | All compared methods use [shared conditions], and [actual differences] are reported separately. |
 
 #### E-RESULT · 结果段
 
@@ -53,7 +53,7 @@ Results 不是图表说明书：定位图表后，还要说明最重要的现象
 | S1 | 问题 | We examine the effect of [component or design choice] on [claimed capability]. |
 | S2 | 比较 | We compare [actual variants] under [controlled conditions]. |
 | S3 | 观察 | Table/Fig. [reference] shows [observed change]. |
-| S4 | 解释 | This result indicates [supported interpretation]; [remaining uncertainty, if material]. |
+| S4 | 解释 | This result indicates [supported interpretation], although [remaining uncertainty, if material]. |
 
 #### E-DOMAIN · 域内与域外比较
 
@@ -360,5 +360,5 @@ Text2VDM 的五句跨页段只支持实际目标、问题、参与者、随机�
 | S2 | 配对协议 | Each pair uses matched [viewpoints/initial conditions], with [randomization]. |
 | S3 | 样本口径 | The study includes [participants] and [judgments], with repeated responses handled by [analysis]. |
 | S4 | 结果 | [Proportion/estimate] favors [method] for [criterion]. |
-| S5 | 解释边界 | This indicates a perceptual preference under the study protocol; [physical quantity] is not directly measured. |
+| S5 | 解释边界 | This indicates a perceptual preference under the study protocol, since [physical quantity] is not directly measured. |
 

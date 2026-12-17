@@ -74,7 +74,7 @@ Citation rules:
 
 - Every prior-work claim in the introduction must have a citation. A paragraph that describes what "existing methods" do without citing any is incomplete.
 - Cover the relevant foundations, closest approaches, and gap with verified citations. Citation count alone is not a completeness criterion.
-- Use natural citation weaving: claim first, citation second. "Large-scale pretraining on web-scale data [4,5] has become the dominant paradigm..." not "Brown et al. [4] and Chowdhery et al. [5] proposed..."
+- Use natural citation weaving and put each citation where its support applies, directly after the model, method, or claim it backs, as in "GPT-3 [4] and PaLM [5] show that large-scale pretraining..." or "As Brown et al. [4] demonstrate, ...". Spread citations across sentences instead of stacking them at the end of a paragraph, and avoid parenthetical asides. See `../house-style.md`.
 - Do not use more than one "Author et al. [N]" as a sentence subject per paragraph. Prefer "Self-attention mechanisms [1]..." over "Vaswani et al. [1] proposed..."
 
 Checks:

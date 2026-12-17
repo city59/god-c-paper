@@ -115,6 +115,69 @@ def _line_number(text: str, position: int) -> int:
     return text.count("\n", 0, position) + 1
 
 
+CITE_RE = re.compile(r"\\cite[a-zA-Z]*\*?(?:\[[^\]]*\]){0,2}\{([^}]*)\}")
+# Command arguments whose colons and parentheses are not authored prose.
+NON_PROSE_ARGS = r"\\(?:ref|cref|Cref|autoref|eqref|label|cite[a-zA-Z]*|url|href|includegraphics|input|include|bibliography|bibliographystyle)\*?(?:\[[^\]]*\])*\{[^}]*\}"
+ALLOWED_PARENS = re.compile(
+    r"\((?:[A-Z][A-Za-z0-9-]*[A-Z][A-Za-z0-9-]*s?|\d+(?:\.\d+)?|[a-z]|[ivx]+|\d{4}[a-z]?)\)"
+)
+
+
+def _blank(match: re.Match) -> str:
+    return re.sub(r"[^\n]", " ", match.group(0))
+
+
+def _house_style_issues(prose: str) -> list:
+    """Colons, semicolons, parentheses and clustered citations (references/house-style.md)."""
+    issues = []
+    text = re.sub(NON_PROSE_ARGS, _blank, prose)
+    text = re.sub(r"https?://\S+", _blank, text)
+    for match in re.finditer(r"(?<!\d)[:;](?!\d)|[：；]", text):
+        line_start = text.rfind("\n", 0, match.start()) + 1
+        line_end = text.find("\n", match.start())
+        line_end = len(text) if line_end < 0 else line_end
+        excerpt = text[max(line_start, match.start() - 30):min(line_end, match.start() + 30)].strip()
+        issues.append({
+            "code": "colon_semicolon",
+            "severity": "warning",
+            "line": _line_number(text, match.start()),
+            "text": excerpt,
+            "message": "Rewrite the colon or semicolon as a full sentence or connective unless it is required.",
+        })
+    for match in re.finditer(r"\([^()\n]{1,200}\)|（[^（）\n]{1,200}）", text):
+        if ALLOWED_PARENS.fullmatch(match.group(0)):
+            continue
+        issues.append({
+            "code": "parenthesis",
+            "severity": "warning",
+            "line": _line_number(text, match.start()),
+            "text": match.group(0)[:80],
+            "message": "Turn the parenthetical into a clause or sentence; state sources directly, e.g. 'As shown in [12]'.",
+        })
+    for match in CITE_RE.finditer(prose):
+        keys = [k for k in match.group(1).split(",") if k.strip()]
+        if len(keys) >= 4:
+            issues.append({
+                "code": "citation_stack",
+                "severity": "warning",
+                "line": _line_number(prose, match.start()),
+                "text": match.group(0)[:80],
+                "message": f"{len(keys)} keys in one citation; split them by what each source supports and place each after its model or claim.",
+            })
+    for para_match in re.finditer(r"[^\n]*\S[^\n]*(?:\n[^\n]*\S[^\n]*)*", prose):
+        para = para_match.group(0)
+        sentences = [s for s in re.split(r"(?<=[.!?。！？])\s+", para.strip()) if len(_words(s)) >= 3]
+        cited = [i for i, s in enumerate(sentences) if CITE_RE.search(s)]
+        if len(sentences) >= 3 and cited and cited == [len(sentences) - 1] and len(CITE_RE.findall(sentences[-1])) >= 2:
+            issues.append({
+                "code": "citation_at_paragraph_end",
+                "severity": "warning",
+                "line": _line_number(prose, para_match.start()),
+                "message": "All citations in this paragraph sit in its last sentence; move each to the sentence and model it supports.",
+            })
+    return issues
+
+
 def inspect(text: str, scope: str) -> dict:
     prose = _prose_only(text)
     issues: list[dict] = []
@@ -200,16 +263,7 @@ def inspect(text: str, scope: str) -> dict:
                 "message": "Review unusually uniform paragraph lengths; retain them when the genre requires regularity.",
             })
 
-    semicolons = prose.count(";")
-    semicolon_rate = (semicolons * 1000 / word_count) if word_count else 0.0
-    if semicolon_rate > 2:
-        issues.append({
-            "code": "semicolon_density",
-            "severity": "advisory",
-            "count": semicolons,
-            "per_1000_words": round(semicolon_rate, 2),
-            "message": "Review semicolon density above two per 1,000 prose words.",
-        })
+    issues.extend(_house_style_issues(prose))
 
     return {
         "scope": scope,
